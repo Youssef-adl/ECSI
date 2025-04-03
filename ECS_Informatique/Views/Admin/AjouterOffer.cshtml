@@ -1,0 +1,316 @@
+﻿@model ECS_Informatique.ViewModel.Offer
+
+@{
+    ViewData["Title"] = "Ajouter un nouveau Offer";
+}
+
+<style>
+
+    /* Main Form Styling */
+.php-email-form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.php-email-form h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+    
+}
+
+.php-email-form .form-label {
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.php-email-form .form-control,
+.php-email-form .form-select {
+    height: 48px;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    color: #333;
+    transition: all 0.3s ease;
+    box-shadow: none;
+}
+
+.php-email-form .form-control:focus,
+.php-email-form .form-select:focus {
+    border-color: #18D26E;
+    box-shadow: 0 0 0 0.25rem rgba(24, 210, 110, 0.25);
+}
+
+.php-email-form textarea.form-control {
+    height: auto;
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Button Styling */
+.php-email-form .btn-primary {
+    background-color: #18D26E;
+    border-color: #18D26E;
+    padding: 10px 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.php-email-form .btn-primary:hover {
+    background-color: #15b85f;
+    border-color: #15b85f;
+    transform: translateY(-2px);
+}
+
+.php-email-form .btn-secondary {
+    padding: 10px 30px;
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+/* Competences Section */
+#competences-container {
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 10px;
+}
+
+.input-group .btn {
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-success {
+    background-color: #18D26E;
+    border-color: #18D26E;
+}
+
+.btn-success:hover {
+    background-color: #15b85f;
+    border-color: #15b85f;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+ .php-email-form .error-message4 {
+    display: none;
+    background: #df1529;
+    color: #ffffff;
+    text-align: left;
+    padding: 15px;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+
+
+.php-email-form .sent-message4 {
+    display: none;
+    color: #ffffff;
+    background: #059652;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+
+/* Form Group Spacing */
+.form-group.mb-3 {
+    margin-bottom: 1.5rem !important;
+}
+
+/* Responsive Adjustments */
+@@media (max-width: 768px) {
+    .php-email-form {
+        padding: 20px;
+    }
+    
+    .php-email-form .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .php-email-form .btn-secondary {
+        margin-left: 0;
+    }
+}
+
+   
+</style>
+
+<center><h2>@ViewData["Title"]</h2></center><br>
+
+
+<form action="AjouterOffer" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="300" id="contactForm">
+
+    @Html.AntiForgeryToken()
+
+    <input type="hidden" name="IsActive" value="oui" />
+   
+    
+    <div class="form-group mb-3">
+        <label for="Nom_poste" class="form-label">Nom de poste</label>
+        <input type="text" name="Nom_poste" class="form-control" required/>
+    </div>
+    
+    <div class="form-group mb-3">
+        <label for="Description" class="form-label">Description</label>
+        <textarea name="Description" class="form-control" required></textarea>
+    </div>
+    
+    <div class="form-group mb-3">
+        <label for="Diplome" class="form-label">Diplôme</label>
+        <input type="text" name="Diplome" class="form-control" required/>
+    </div>
+
+    <div class="form-group mb-3" id="competences-container">
+    <label class="form-label">Compétences</label>
+    <div class="input-group mb-2">
+        <input type="text" name="Competencee" class="form-control" required/>
+        <button type="button" class="btn btn-success add-competence" title="Ajouter une compétence">
+            <i class="bi bi-plus"></i> +
+        </button>
+    </div>
+</div>
+    
+    <div class="form-group mb-3">
+        <label for="Langue" class="form-label">Langue</label>
+        <input type="text" name="Langue" class="form-control" required/>
+    </div>
+    
+    <div class="form-group mb-3">
+        <label for="Experience" class="form-label">Expérience</label>
+        <input type="text" name="Experience" class="form-control" required/>
+    </div>
+    
+    <div class="form-group mb-3">
+        <label for="TypeContrat" class="form-label">Type de contrat</label>
+        <select name="TypeContrat" class="form-select" required>
+            <option value="">-- Sélectionnez un type --</option>
+            <option value="CDI">CDI</option>
+            <option value="CDD">CDD</option>
+            <option value="Freelance">Freelance</option>
+            <option value="Stage">Stage</option>
+            <option value="Anapec">Anapec</option>
+        </select>
+    </div>
+    
+    <div class="form-group mb-3">
+        <label for="ModeTravail" class="form-label">Mode de travail</label>
+        <select name="ModeTravail" class="form-select" required>
+            <option value="">-- Sélectionnez un mode --</option>
+            <option value="Présentiel">Présentiel</option>
+            <option value="Hybride">Hybride</option>
+            <option value="Distantiel">Distantiel</option>
+        </select>
+    </div>
+    
+    <div class="form-group">
+        <div class="error-message4" style="display:none;">Errour</div>
+        <div class="sent-message4" style="display:none;">l'Offer ajouté avec success !'</div>
+        <button id="btn-dmnd" type="submit" class="btn btn-primary">Ajouter</button>
+        <a asp-action="ListeOffers" asp-controller="Admin" class="btn btn-secondary">Annuler</a>
+    </div>
+</form>
+
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+        $(document).ready(function() {
+    $('#contactForm').submit(function(e) {
+        e.preventDefault();
+        
+        var form = $(this);
+        var formData = new FormData(form[0]);
+        
+        // Show loading state
+        var submitButton = $('#btn-dmnd');
+        var originalButtonText = submitButton.text();
+        submitButton.prop('disabled', true).text('Envoi en cours...');
+        
+        $.ajax({
+            url: form.attr('action'),
+            type: 'POST',
+            data: formData,
+            processData: false,
+            contentType: false,
+            success: function(response) {
+                if (response.success) {
+                    submitButton.hide();
+                    $('.error-message4').hide();
+                    $('.sent-message4').text(response.message).show();
+                    form[0].reset();
+
+                    setTimeout(function() {
+        window.location.href = '@Url.Action("ListeOffers")';
+    }, 2000); 
+                } else {
+                    showError(response.errors || ["Une erreur s'est produite"]);
+                }
+            },
+            error: function(xhr) {
+                var errorMsg = ["Erreur lors de l'envoi"];
+                if (xhr.responseJSON && xhr.responseJSON.errors) {
+                    errorMsg = xhr.responseJSON.errors;
+                }
+                showError(errorMsg);
+            },
+            complete: function() {
+                submitButton.prop('disabled', false).text(originalButtonText);
+            }
+        });
+        
+        function showError(errors) {
+            $('.sent-message4').hide();
+            $('.error-message4').html(errors.join('<br>')).show();
+        }
+    });
+});
+    </script>
+
+    <script>
+        $(document).ready(function() {
+            // Add new competence field
+            $(document).on('click', '.add-competence', function() {
+                var newInput = $(`
+                    <div class="input-group mb-2">
+                        <input type="text" name="Competencee" class="form-control" required/>
+                        <button type="button" class="btn btn-danger remove-competence" title="Supprimer cette compétence">
+                            <i class="bi bi-x"></i> X
+                        </button>
+                    </div>
+                `);
+                $('#competences-container').append(newInput);
+            });
+
+            // Remove competence field
+            $(document).on('click', '.remove-competence', function() {
+                $(this).closest('.input-group').remove();
+                
+                // Ensure at least one field remains
+                if ($('#competences-container .input-group').length === 0) {
+                    $('#competences-container').append(`
+                        <div class="input-group mb-2">
+                            <input type="text" name="Competencee" class="form-control" required/>
+                            <button type="button" class="btn btn-success add-competence" title="Ajouter une compétence">
+                                <i class="bi bi-plus"></i> +
+                            </button>
+                        </div>
+                    `);
+                }
+            });
+        });
+    </script>

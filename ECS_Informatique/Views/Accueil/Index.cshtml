@@ -1,0 +1,1263 @@
+﻿
+@model IEnumerable<ECS_Informatique.ViewModel.Contact>
+@{
+    Layout = null;
+}
+
+
+    
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>ECS Informatique</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/logo1.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="~/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="~/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="~/assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="~/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="~/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="~/assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: BizPage
+  * Template URL: https://bootstrapmade.com/bizpage-bootstrap-business-template/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+<style>
+  html,
+    body {
+      position: relative;
+      height: 100%;
+    }
+
+    body {
+      background: #eee;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #000;
+      margin: 0;
+      padding: 0;
+    }
+
+    swiper-container {
+      width: 100%;
+      height: 100%;
+    }
+
+    swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .btn-group-ville {
+  margin-bottom: 30px;
+}
+.btn-group-ville button {
+  padding: 8px 20px;
+  font-weight: 500;
+}
+.city-info {
+  transition: all 0.3s ease;
+}
+
+.php-email-form .error-message2 {
+    display: none;
+    background: #df1529;
+    color: #ffffff;
+    text-align: left;
+    padding: 15px;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+
+
+.php-email-form .sent-message2 {
+    display: none;
+    color: #ffffff;
+    background: #059652;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+
+.php-email-form .error-message3 {
+    display: none;
+    background: #df1529;
+    color: #ffffff;
+    text-align: left;
+    padding: 15px;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+
+
+.php-email-form .sent-message3 {
+    display: none;
+    color: #ffffff;
+    background: #059652;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+</style>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        
+         <img style="width: auto; height: auto;" src="~/assets/img/logo2.png"  alt="">
+       <!-- <h1 class="sitename">BizPage</h1> -->
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Accueil</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#services">Services</a></li>
+         <!-- <li><a href="#portfolio">Portfolio</a></li> -->
+        <!-- <li><a href="#References">References</a></li>-->
+        <!-- <li><a href="#Partenaires">Partenaires</a></li>-->
+          <li><a href="#team">Équipe</a></li>
+         <!-- <li><a href="blog.html">Blog</a></li> -->
+          <li class="dropdown"><a href=""><span>Carriére</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a asp-controller="Accueil" asp-action="Carriere">Voir nous offers</a></li>
+              <li><a asp-controller="Accueil" asp-action="DemandeLibre">Candidature spontanée</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <div id="hero-carousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+
+        <div class="carousel-item active">
+          <img src="~/assets/img/hero-carousel/img3.jpeg" alt="">
+          <div class="carousel-container">
+            <h2>Votre partenaire pour la Transformation digital</h2>
+            <p>Développez votre avenir numérique avec nos solutions sur mesure. Nous vous accompagnons dans chaque étape pour transformer vos idées en projets concrets et performants.</p>
+            <a href="#featured-services" class="btn-get-started">Commencer</a>
+          </div>
+        </div><!-- End Carousel Item -->
+
+        <div class="carousel-item">
+          <img src="~/assets/img/hero-carousel/hero-carousel-2.jpg" alt="">
+          <div class="carousel-container">
+            <h2>Votre accélérateur de croissance digitale</h2>
+            <p>Libérez le potentiel numérique de votre entreprise grâce à nos technologies innovantes et notre expertise sectorielle.</p>
+            <a href="#featured-services" class="btn-get-started">Commencer</a>
+          </div>
+        </div><!-- End Carousel Item -->
+
+        <div class="carousel-item">
+          <img src="~/assets/img/hero-carousel/hero-carousel-3.jpg" alt="">
+          <div class="carousel-container">
+            <h2>Architectes de votre réussite numérique</h2>
+            <p>De la stratégie à l'exécution, nous concevons des solutions digitales qui transforment durablement votre business.</p>
+            <a href="#featured-services" class="btn-get-started">Commencer</a>
+          </div>
+        </div><!-- End Carousel Item -->
+
+        <div class="carousel-item">
+          <img src="~/assets/img/hero-carousel/hero-carousel-4.jpg" alt="">
+          <div class="carousel-container">
+            <h2>Partenaire tech pour entreprises ambitieuses</h2>
+            <p>Nous transformons vos défis opérationnels en avantages compétitifs grâce à la Business Intelligence et l'analyse décisionnelle.</p>
+            <a href="#featured-services" class="btn-get-started">Commencer</a>
+          </div>
+        </div><!-- End Carousel Item -->
+
+        <div class="carousel-item">
+          <img src="~/assets/img/hero-carousel/hero-carousel-5.jpg" alt="">
+          <div class="carousel-container">
+            <h2>Le digital sur mesure pour votre performance</h2>
+            <p>Solutions intégrées et accompagnement expert pour faire de votre transformation digitale un succès mesurable.</p>
+            <a href="#featured-services" class="btn-get-started">Commencer</a>
+          </div>
+        </div><!-- End Carousel Item -->
+
+        <a class="carousel-control-prev" href="#hero-carousel" role="button" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bi bi-chevron-left" aria-hidden="true"></span>
+        </a>
+
+        <a class="carousel-control-next" href="#hero-carousel" role="button" data-bs-slide="next">
+          <span class="carousel-control-next-icon bi bi-chevron-right" aria-hidden="true"></span>
+        </a>
+
+        <ol class="carousel-indicators"></ol>
+
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- Featured Services Section -->
+    <section id="featured-services" class="featured-services section dark-background">
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="icon flex-shrink-0"><i class="bi bi-code"></i></div>
+            <div>
+              <h4 class="title">Développement</h4>
+              <p class="description">Nous développons des applications sur mesure, de la conception à la mise en œuvre, pour des solutions digitales efficaces.</p>
+              <a href="#services" class="readmore stretched-link"><span>Voir plus</span><i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="icon flex-shrink-0"><i class="bi bi-diagram-3"></i></div>
+            <div>
+              <h4 class="title">Résaux et infrastructure</h4>
+              <p class="description">Conception, déploiement et maintenance des réseaux informatiques et infrastructures technologiques pour une connectivité optimale.</p>
+              <a href="#services" class="readmore stretched-link"><span>Voir plus</span><i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
+            <div class="icon flex-shrink-0"><i class="bi bi-bar-chart"></i></div>
+            <div>
+              <h4 class="title">Business Intelligence</h4>
+              <p class="description">Transformez vos données en insights stratégiques grâce à des solutions de Business Intelligence sur mesure pour une prise de décision éclairée.</p>
+              <a href="#services" class="readmore stretched-link"><span>Voir plus</span><i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Featured Services Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>À propos de nous</h2>
+        <p>Fournisseur de solutions informatiques innovantes pour accompagner votre croissance.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
+            <p class="who-we-are">Qui sommes-nous ?</p>
+            <h3>Révolutionner l'Informatique avec Expertise et Innovation</h3>
+            <p class="fst-italic">
+              La société ECS Informatique, créé en 1988, s'est fixée comme objectif d’accompagner les administrations et entreprises dans l’élaboration et le développement de leur système d’information. Elle entend ainsi répondre à leur besoin, les servir au mieux, et créer un véritable partenariat avec sa clientèle.
+<br>
+Dans un contexte de plus en plus exigeant et dans lequel les technologies ne cessent de se multiplier et d'évoluer, les utilisateurs s'appuient plus que jamais sur leurs partenaires intégrateurs. C'est la raison pour laquelle ECS Informatique vous accompagne durant l'intégralité de vos projets, depuis les phases de conception et d'achat jusqu'à l'exploitation de vos solutions informatique, en s'inscrivant toujours dans une démarche d'amélioration de votre expérience client et en adoptant une démarche qualité, qui a fait le succès de l'entreprise depuis sa création.
+            </p>
+            <ul>
+              <li><i class="bi bi-check-circle"></i> <span>Consultation et audit des systèmes informatiques existants.</span></li>
+              <li><i class="bi bi-check-circle"></i> <span>Développement de logiciels sur mesure et applications web.</span></li>
+              <li><i class="bi bi-check-circle"></i> <span>Gestion et maintenance des infrastructures IT pour garantir leur performance.</span></li>
+            </ul>
+            <a href="#" class="read-more"><span>Voir plus</span><i class="bi bi-arrow-right"></i></a>
+          </div>
+
+          <div class="col-lg-6 about-images" data-aos="fade-up" data-aos-delay="200">
+            <div class="row gy-4">
+              <div class="col-lg-6">
+                <div class="row gy-4">
+                  <div class="col-lg-12">
+                    <img src="~/assets/img/entreprise/photodirecteur.jpg"  class="img-fluid" alt="">
+                  </div>
+                  <div class="col-lg-12">
+                    <img src="~/assets/img/entreprise/photoequipe2.jpg" class="img-fluid" alt="">
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="row gy-4">
+                  <div class="col-lg-12">
+                    <img src="~/assets/img/entreprise/photo9.jpg" class="img-fluid" alt="">
+                  </div>
+                  <div class="col-lg-12">
+                    <img src="~/assets/img/entreprise/photoequipe.jpg" class="img-fluid" alt="">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section><!-- /About Section -->
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Clients</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Projets</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="22" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Partenaires</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Équipe</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Stats Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Services</h2>
+        <p>Découvrez nos solutions innovantes et personnalisées pour répondre aux besoins spécifiques de votre entreprise et optimiser vos opérations.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-code icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a  class="stretched-link">Développement d'applications</a></h4>
+                <p class="description">Créez des applications sur mesure adaptées à vos besoins spécifiques. Du développement web et mobile à des solutions logicielles complexes, nous vous accompagnons dans la création d’applications performantes, intuitives et évolutives pour optimiser votre entreprise.</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-shield-lock icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a  class="stretched-link">Sécurité des systèmes d'information</a></h4>
+                <p class="description">Protégez vos données et vos systèmes contre les menaces potentielles avec des solutions de sécurité informatique avancées. Garantissez la confidentialité, l'intégrité et la disponibilité de vos informations grâce à des protocoles de sécurité robustes et des stratégies de prévention efficaces.</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-server icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a  class="stretched-link">Infrastructure</a></h4>
+                <p class="description">Optimisez et modernisez votre infrastructure informatique avec des solutions robustes et évolutives. Assurez la disponibilité, la sécurité et la performance de vos systèmes, tout en réduisant les coûts et en améliorant la flexibilité.</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-graph-up icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a  class="stretched-link">Business Intelligence</a></h4>
+                <p class="description">Transformez vos données en informations stratégiques grâce à des solutions de Business Intelligence. Analysez, visualisez et prenez des décisions éclairées pour améliorer la performance de votre entreprise et optimiser vos opérations.</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-cloud icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a  class="stretched-link">Cloud</a></h4>
+                <p class="description">Profitez de la flexibilité et de la sécurité des solutions cloud pour stocker, accéder et gérer vos données et applications à tout moment et en tout lieu. Optimisez vos processus d'affaires avec des solutions évolutives et accessibles.</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-book icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a  class="stretched-link">ERP Education</a></h4>
+                <p class="description">Un système ERP complet pour les établissements éducatifs, optimisant la gestion des cours, des étudiants, des finances et des ressources pédagogiques, tout en assurant une expérience d'apprentissage plus fluide et plus efficace.</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- References Section -->
+    <section id="References" class="References section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Nos References</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div style="height: 250px;">
+          <swiper-container class="mySwiper" init="false">
+            <swiper-slide><img src="~/assets/img/References/minister_finance.jpg" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/References/ministere_transport.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/References/ancfcc.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/References/bank_almaghreb.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/References/onp.jpg" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/References/Akwagroup.jpg" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/References/ministere_sante.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/References/uic.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/References/tanger_med.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+          </swiper-container>
+        </div>
+
+      </div>
+
+    </section><!-- /References Section -->
+
+     <!-- References Section -->
+     <section id="Partenaires" class="Partenaires section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Nos Partenaires</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div style="height: 250px;">
+          <swiper-container 
+  class="mySwiper2" init="false">
+            <swiper-slide><img src="~/assets/img/partenaires/Microsoft.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/partenaires/vmware.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/partenaires/Cisco.jpg" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/partenaires/E-charlemagne.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/partenaires/hp.png" style="width: 100px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/partenaires/Dell.png" style="width: 100px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/partenaires/Hewlett_Packard.svg" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/partenaires/lenovo.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/partenaires/Kaspersky.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/partenaires/Fortinet.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/partenaires/symantec.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/partenaires/NetApp.svg" style="width: 100px;height: auto;" alt=""></swiper-slide>
+            <swiper-slide><img src="~/assets/img/partenaires/Veeam.png" style="width: 200px;height: auto;" alt=""></swiper-slide>
+          </swiper-container>
+        </div>
+
+      </div>
+
+    </section><!-- /Partenaires Section -->
+
+    
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section dark-background">
+
+      <img src="~/assets/img/cta-bg.jpg" alt="">
+
+      <div class="container">
+        <div class="row justify-content-center" data-aos="zoom-in" data-aos-delay="100">
+          <div class="col-xl-10">
+            <div class="text-center">
+              <h3>Prêt à transformer votre infrastructure IT ?</h3>
+              <p>Experts en solutions informatiques innovantes, nous accompagnons votre entreprise dans sa transformation digitale. Parlons de votre projet dès maintenant !</p>
+              <a class="cta-btn" href="#contact">Contactez nos experts</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Call To Action Section -->
+
+    
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Témoignages</h2>
+        <p>Découvrez ce que nos clients disent de nous.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="~/assets/img/team/moi.jpg" class="testimonial-img" alt="">
+                <h3>Saul Goodman</h3>
+                <h4>Ceo &amp; Founder</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="~/assets/img/team/moi.jpg" class="testimonial-img" alt="">
+                <h3>Sara Wilsson</h3>
+                <h4>Designer</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="~/assets/img/team/moi.jpg" class="testimonial-img" alt="">
+                <h3>Jena Karlis</h3>
+                <h4>Store Owner</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="~/assets/img/team/moi.jpg" class="testimonial-img" alt="">
+                <h3>Matt Brandon</h3>
+                <h4>Freelancer</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="~/assets/img/team/moi.jpg" class="testimonial-img" alt="">
+                <h3>John Larson</h3>
+                <h4>Entrepreneur</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Team Section -->
+    <section id="team" class="team section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>l'Équipe</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="member">
+              <img src="~/assets/img/team/moi.jpg" class="img-fluid" alt="">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Soufiane Ait hammou</h4>
+                  <span>Développeur Full-stack</span>
+                  <div class="social">
+                    <a href=""><i class="bi bi-twitter-x"></i></a>
+                    <a href=""><i class="bi bi-facebook"></i></a>
+                    <a href=""><i class="bi bi-instagram"></i></a>
+                    <a href=""><i class="bi bi-linkedin"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="member">
+              <img src="~/assets/img/team/moi.jpg" class="img-fluid" alt="">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Sarah Jhonson</h4>
+                  <span>Product Manager</span>
+                  <div class="social">
+                    <a href=""><i class="bi bi-twitter-x"></i></a>
+                    <a href=""><i class="bi bi-facebook"></i></a>
+                    <a href=""><i class="bi bi-instagram"></i></a>
+                    <a href=""><i class="bi bi-linkedin"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="member">
+              <img src="~/assets/img/team/moi.jpg" class="img-fluid" alt="">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>William Anderson</h4>
+                  <span>CTO</span>
+                  <div class="social">
+                    <a href=""><i class="bi bi-twitter-x"></i></a>
+                    <a href=""><i class="bi bi-facebook"></i></a>
+                    <a href=""><i class="bi bi-instagram"></i></a>
+                    <a href=""><i class="bi bi-linkedin"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="member">
+              <img src="~/assets/img/team/moi.jpg" class="img-fluid" alt="">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4>Amanda Jepson</h4>
+                  <span>Accountant</span>
+                  <div class="social">
+                    <a href=""><i class="bi bi-twitter-x"></i></a>
+                    <a href=""><i class="bi bi-facebook"></i></a>
+                    <a href=""><i class="bi bi-instagram"></i></a>
+                    <a href=""><i class="bi bi-linkedin"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Team Section -->
+
+    
+
+    <!-- Faq Section -->
+    <section id="faq" class="faq section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Questions Fréquentes</h2>
+        <p>Retrouvez les réponses aux questions les plus courantes sur nos services et solutions.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+
+            <div class="faq-container">
+
+              <div class="faq-item">
+                <h3>Quels services informatiques proposez-vous ?</h3>
+                <div class="faq-content">
+                  <p>Nous offrons des solutions complètes : <br><br>
+
+                    • Développement logiciel sur mesure <br>
+                    
+                    • Infogérance et maintenance IT <br>
+                    
+                    • Solutions cloud sécurisées <br>
+                    
+                    • Cybersécurité pour entreprises <br>
+                    
+                    • Création de sites web professionnels</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Travaillez-vous avec des secteurs spécifiques ?</h3>
+                <div class="faq-content">
+                  <p>Oui, nous accompagnons : <br><br>
+                    • Banques & assurances (solutions conformes à la réglementation marocaine) <br>
+                    • PME/TPE (packages adaptés aux budgets) <br>
+                    • Administration publique (dématérialisation) <br>
+                    • E-commerce (plateformes sécurisées)</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Quel est votre délai d'intervention pour le dépannage ?</h3>
+                <div class="faq-content">
+                  <p>• Urgences : Intervention sous 4h à Rabat/Salé <br>
+
+                    • Standard : Sous 24h ouvrées <br>
+                    
+                    • Support 6j/7 par téléphone/TeamViewer</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div><!-- End Faq Column-->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="faq-container">
+
+              <div class="faq-item">
+                <h3>Proposez-vous des forfaits adaptés aux startups ?</h3>
+                <div class="faq-content">
+                  <p>Absolument ! Nos offres startup incluent : <br><br>
+                    • Audit IT gratuit <br>
+                    • Hébergement cloud à prix préférentiel <br>
+                    • Paiement échelonné possible</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Êtes-vous certifiés pour les projets sensibles ?</h3>
+                <div class="faq-content">
+                  <p>Nous disposons de : <br><br>
+
+                    • Certification RGPD pour la protection des données <br>
+                    
+                    • Partenariats Microsoft Gold & Cisco <br>
+                    
+                    • Agrément ANSSI pour la sécurité nationale</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Quelle est votre zone de couverture au Maroc ?</h3>
+                <div class="faq-content">
+                  <p>Avec notre siège à Rabat et des antennes à Casablanca et Tanger, nous intervenons sur l'ensemble du territoire marocain.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div><!-- End Faq Column-->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Faq Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Nous sommes à votre écoute ! N'hésitez pas à nous contacter pour toute question ou demande d'information. Nous serons ravis de vous aider et de répondre à vos besoins.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="city-selector mb-4 text-center" data-aos="fade-up">
+          <div class="btn-group-ville" role="group">
+            <button type="button" class="btn btn-outline-success active" data-city="rabat">Rabat</button>
+            <button type="button" class="btn btn-outline-success" data-city="casa">Casablanca</button>
+            <button type="button" class="btn btn-outline-success" data-city="tanger">Tanger</button>
+          </div>
+        </div>
+        
+        <div class="row gy-4" data-aos="fade-up" data-aos-delay="200">
+          
+          <!-- Rabat Info (default visible) -->
+          <div class="col-lg-4 city-info rabat">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center">
+              <i class="bi bi-geo-alt"></i>
+              <h3>Adresse</h3>
+              <p>54 Avenue Mehdi Ben Barka</p>
+              <p>Rabat, Maroc</p>
+            </div>
+          </div>
+        
+          <div class="col-lg-4 city-info rabat">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center info-item-borders">
+              <i class="bi bi-telephone"></i>
+              <h3>Appelez-nous</h3>
+              <p>+212(0) 530-300600</p>
+              <p>+212(0) 5 30 300 602</p>
+            </div>
+          </div>
+        
+          <div class="col-lg-4 city-info rabat">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center">
+              <i class="bi bi-envelope"></i>
+              <h3>Email</h3>
+              <p>ecs@ecs.net.ma</p>
+            
+            </div>
+          </div>
+        
+          <!-- Casablanca Info (hidden by default) -->
+          <div class="col-lg-4 city-info casa d-none">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center">
+              <i class="bi bi-geo-alt"></i>
+              <h3>Adresse</h3>
+              <p>35 Avenue 2 Mars, Appartement 2</p>
+              <p>Casablanca, Maroc</p>
+            </div>
+          </div>
+        
+          <div class="col-lg-4 city-info casa d-none">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center info-item-borders">
+              <i class="bi bi-telephone"></i>
+              <h3>Appelez-nous</h3>
+              <p>+212(0) 22 49 05 68</p>
+              <p>+212(0) 22 49 05 91</p>
+            </div>
+          </div>
+        
+          <div class="col-lg-4 city-info casa d-none">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center">
+              <i class="bi bi-envelope"></i>
+              <h3>Email</h3>
+              <p>ecscasa@ecs.net.ma</p>
+             
+            </div>
+          </div>
+        
+          <!-- Tanger Info (hidden by default) -->
+          <div class="col-lg-4 city-info tanger d-none">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center">
+              <i class="bi bi-geo-alt"></i>
+              <h3>Adresse</h3>
+              <p>Avenue Tantan, Résidence Ouargua 2 App 88</p>
+              <p>Tanger, Maroc</p>
+            </div>
+          </div>
+        
+          <div class="col-lg-4 city-info tanger d-none">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center info-item-borders">
+              <i class="bi bi-telephone"></i>
+              <h3>Appelez-nous</h3>
+              <p>+212(0) 539-322923</p>
+              <p>+212(0) 5 39 32 28 09</p>
+            </div>
+          </div>
+        
+          <div class="col-lg-4 city-info tanger d-none">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center">
+              <i class="bi bi-envelope"></i>
+              <h3>Email</h3>
+              <p>ecs@ecs.net.ma</p>
+              
+            </div>
+          </div>
+        
+        </div>
+
+    <form asp-action="Index" id="contactForm" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="300">
+    @Html.AntiForgeryToken()
+    <div class="row gy-4">
+        <div class="col-md-4">
+            <input type="text" name="Nom_complet" class="form-control" placeholder="Nom et Prénom" required>
+            <span class="text-danger field-validation-error" data-valmsg-for="Nom_complet" data-valmsg-replace="true"></span>
+        </div>
+        <div class="col-md-4">
+            <input type="email" class="form-control" name="Email" placeholder="Email" required>
+            <span class="text-danger field-validation-error" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+        </div>
+        <div class="col-md-4">
+            <input type="tel" name="Telephone" class="form-control" placeholder="Téléphone">
+            <span class="text-danger field-validation-error" data-valmsg-for="Telephone" data-valmsg-replace="true"></span>
+        </div>
+        <div class="col-md-12">
+            <input type="text" class="form-control" name="Objet" placeholder="Objet" required>
+            <span class="text-danger field-validation-error" data-valmsg-for="Objet" data-valmsg-replace="true"></span>
+        </div>
+        <div class="col-md-12">
+            <textarea class="form-control" name="Message" rows="6" placeholder="Message" required wrap="hard"></textarea>
+            <span class="text-danger field-validation-error" data-valmsg-for="Message" data-valmsg-replace="true"></span>
+        </div>
+        <div class="col-md-12 text-center">
+           <div class="error-message2" style="display:none;">Errour</div>
+           <div class="sent-message2" style="display:none;">Ton message est bien reçu. Merci!</div>
+            <button id="btn-save" type="submit">Envoyer</button>
+        </div>
+    </div>
+</form>
+
+     
+  
+
+
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">ECS Informatique</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>Siége Rabat</p>
+            <p>54 Avenue Mehdi Ben Barka - Rabat, Maroc</p>
+            <p class="mt-3"><strong>Téléphone:</strong> <span>+212(0) 530-300600</span></p>
+            <p><strong>Email:</strong> <span>ecs@ecs.net.ma</span></p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Liens utiles</h4>
+          <ul>
+            <li><a href="#hero">Accueil</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#team">Équipe</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Nos Services</h4>
+          <ul>
+            <li><a href="#services">Développement d'applications</a></li>
+            <li><a href="#services">Sécurité des systèmes d'information</a></li>
+            <li><a href="#services">Infrastructure</a></li>
+            <li><a href="#services">Business Intelligence</a></li>
+            <li><a href="#services">Cloud</a></li>
+            <li><a href="#services">ERP Education</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12 footer-newsletter">
+          <h4>Notre Newsletter</h4>
+          <p>Abonnez-vous à notre newsletter et recevez les dernières actualités sur nos produits et services !</p>
+          <form asp-action="Newsletter" id="newsForm" method="post" class="php-email-form">
+              @Html.AntiForgeryToken()
+            <div class="newsletter-form"><input type="email" name="email" required><input id="btn-news" type="submit" value="Abonnez-vous"></div>
+            <div class="error-message3" style="display:none;">Errour</div>
+            <div class="sent-message3" style="display:none;">Ton abonnement est bien reçu. Merci!</div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>1988-2025</span> <strong class="px-1 sitename">ECS Informatique</strong></p>
+      
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="~/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="~/assets/vendor/php-email-form/validate.js"></script>
+  <script src="~/assets/vendor/aos/aos.js"></script>
+  <script src="~/assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="~/assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="~/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="~/assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="~/assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="~/assets/js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <script>
+    const swiperEl = document.querySelector('.mySwiper')
+    Object.assign(swiperEl, {
+      slidesPerView: 1,
+      spaceBetween: 10,
+      pagination: {
+        clickable: true,
+      },
+      autoplay: {
+      delay: 1500, // time in milliseconds before moving to the next slide (2500ms = 2.5 seconds)
+      disableOnInteraction: false, // slider will continue autoplay even if the user interacts with it
+    },
+      breakpoints: {
+        "@@0.00": {
+          slidesPerView: 1,
+          spaceBetween: 10,
+        },
+        "@@0.75": {
+          slidesPerView: 2,
+          spaceBetween: 20,
+        },
+        "@@1.00": {
+          slidesPerView: 3,
+          spaceBetween: 40,
+        },
+        "@@1.50": {
+          slidesPerView: 4,
+          spaceBetween: 50,
+        },
+      },
+    });
+
+    swiperEl.initialize();
+
+    const swiperEl2 = document.querySelector('.mySwiper2')
+    Object.assign(swiperEl2, {
+      slidesPerView: 1,
+      spaceBetween: 10,
+      pagination: {
+        clickable: true,
+      },
+      autoplay: {
+      delay: 1500, // time in milliseconds before moving to the next slide (2500ms = 2.5 seconds)
+      disableOnInteraction: false, // slider will continue autoplay even if the user interacts with it
+    },
+      breakpoints: {
+        "@@0.00": {
+          slidesPerView: 1,
+          spaceBetween: 10,
+        },
+        "@@0.75": {
+          slidesPerView: 2,
+          spaceBetween: 20,
+        },
+        "@@1.00": {
+          slidesPerView: 3,
+          spaceBetween: 40,
+        },
+        "@@1.50": {
+          slidesPerView: 4,
+          spaceBetween: 50,
+        },
+      },
+    });
+
+    swiperEl2.initialize();
+  </script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const cityButtons = document.querySelectorAll('.btn-group-ville button');
+    
+    cityButtons.forEach(button => {
+      button.addEventListener('click', function() {
+        // Remove active class from all buttons
+        cityButtons.forEach(btn => btn.classList.remove('active'));
+        
+        // Add active class to clicked button
+        this.classList.add('active');
+        
+        // Hide all city info
+        document.querySelectorAll('.city-info').forEach(info => {
+          info.classList.add('d-none');
+        });
+        
+        // Show selected city info
+        const city = this.dataset.city;
+        document.querySelectorAll(`.city-info.${city}`).forEach(info => {
+          info.classList.remove('d-none');
+        });
+      });
+    });
+  });
+  </script>
+
+    <script>
+        $(document).ready(function() {
+            $('#contactForm').submit(function(e) {
+                e.preventDefault();
+
+               var form = $(this);
+    var message = $('textarea[name="Message"]').val().replace(/\r?\n/g, '\n');
+    $('textarea[name="Message"]').val(message);
+                
+                var form = $(this);
+                $.ajax({
+                    url: form.attr('action'),
+                    type: form.attr('method'),
+                    data: form.serialize(),
+                    success: function(response) {
+                        if (response.success) {
+                            $('#btn-save').hide();
+                            $('.error-message2').hide();
+                            $('.sent-message2').show();
+                            form[0].reset();
+                        } else {
+                            $('.sent-message2').hide();
+                            $('.error-message2').show();
+                        }
+                    },
+                    error: function() {
+                        $('.sent-message2').hide();
+                        $('.error-message2').show();
+                    }
+                });
+            });
+        });
+    </script>
+
+     <script>
+        $(document).ready(function() {
+            $('#newsForm').submit(function(e) {
+                e.preventDefault();
+                
+                var form = $(this);
+                $.ajax({
+                    url: form.attr('action'),
+                    type: form.attr('method'),
+                    data: form.serialize(),
+                    success: function(response) {
+                        if (response.success) {
+                            $('#btn-news').hide();
+                            $('.error-message3').hide();
+                            $('.sent-message3').show();
+                            form[0].reset();
+                        } else {
+                            $('.sent-message3').hide();
+                            $('.error-message3').show();
+                        }
+                    },
+                    error: function() {
+                        $('.sent-message3').hide();
+                        $('.error-message3').show();
+                    }
+                });
+            });
+        });
+    </script>
+
+
+</body>
+
+</html>

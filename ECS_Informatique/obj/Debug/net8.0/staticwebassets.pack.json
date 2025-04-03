@@ -1,0 +1,949 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\ECS_Informatique.bundle.scp.css",
+      "PackagePath": "staticwebassets\\ECS_Informatique.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\css\\main.css",
+      "PackagePath": "staticwebassets\\assets\\css\\main.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\References\\Akwagroup.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\References\\Akwagroup.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\References\\ancfcc.png",
+      "PackagePath": "staticwebassets\\assets\\img\\References\\ancfcc.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\References\\bank_almaghreb.png",
+      "PackagePath": "staticwebassets\\assets\\img\\References\\bank_almaghreb.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\References\\minister_finance.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\References\\minister_finance.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\References\\ministere_sante.png",
+      "PackagePath": "staticwebassets\\assets\\img\\References\\ministere_sante.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\References\\ministere_transport.png",
+      "PackagePath": "staticwebassets\\assets\\img\\References\\ministere_transport.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\References\\onp.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\References\\onp.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\References\\tanger_med.png",
+      "PackagePath": "staticwebassets\\assets\\img\\References\\tanger_med.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\References\\uic.png",
+      "PackagePath": "staticwebassets\\assets\\img\\References\\uic.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\about-company-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\about-company-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\about-company-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\about-company-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\about-company-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\about-company-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\apple-touch-icon.png",
+      "PackagePath": "staticwebassets\\assets\\img\\apple-touch-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\blog-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\blog-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\blog-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\blog-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\blog-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\blog-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\blog-4.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\blog-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\blog-5.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\blog-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\blog-6.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\blog-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\blog-inside-post.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\blog-inside-post.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\blog-recent-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\blog-recent-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\blog-recent-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\blog-recent-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\blog-recent-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\blog-recent-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\blog-recent-4.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\blog-recent-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\blog-recent-5.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\blog-recent-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\comments-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\comments-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\comments-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\comments-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\comments-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\comments-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\comments-4.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\comments-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\comments-5.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\comments-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\blog\\comments-6.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\blog\\comments-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\cta-bg.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\cta-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\entreprise\\photo9.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\entreprise\\photo9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\entreprise\\photodirecteur.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\entreprise\\photodirecteur.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\entreprise\\photodirecteur2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\entreprise\\photodirecteur2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\entreprise\\photoecs.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\entreprise\\photoecs.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\entreprise\\photoequipe.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\entreprise\\photoequipe.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\entreprise\\photoequipe2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\entreprise\\photoequipe2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\favicon.png",
+      "PackagePath": "staticwebassets\\assets\\img\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\hero-carousel\\hero-carousel-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\hero-carousel\\hero-carousel-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\hero-carousel\\hero-carousel-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\hero-carousel\\hero-carousel-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\hero-carousel\\hero-carousel-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\hero-carousel\\hero-carousel-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\hero-carousel\\hero-carousel-4.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\hero-carousel\\hero-carousel-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\hero-carousel\\hero-carousel-5.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\hero-carousel\\hero-carousel-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\hero-carousel\\img1.png",
+      "PackagePath": "staticwebassets\\assets\\img\\hero-carousel\\img1.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\hero-carousel\\img2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\hero-carousel\\img2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\hero-carousel\\img3.jpeg",
+      "PackagePath": "staticwebassets\\assets\\img\\hero-carousel\\img3.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\hero-carousel\\img4.jpeg",
+      "PackagePath": "staticwebassets\\assets\\img\\hero-carousel\\img4.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\hero-carousel\\img5.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\hero-carousel\\img5.webp"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\logo.png",
+      "PackagePath": "staticwebassets\\assets\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\logo1.png",
+      "PackagePath": "staticwebassets\\assets\\img\\logo1.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\logo2.png",
+      "PackagePath": "staticwebassets\\assets\\img\\logo2.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\page-title-bg.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\page-title-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\partenaires\\Cisco.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\partenaires\\Cisco.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\partenaires\\Dell.png",
+      "PackagePath": "staticwebassets\\assets\\img\\partenaires\\Dell.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\partenaires\\E-charlemagne.png",
+      "PackagePath": "staticwebassets\\assets\\img\\partenaires\\E-charlemagne.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\partenaires\\Fortinet.png",
+      "PackagePath": "staticwebassets\\assets\\img\\partenaires\\Fortinet.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\partenaires\\Hewlett_Packard.svg",
+      "PackagePath": "staticwebassets\\assets\\img\\partenaires\\Hewlett_Packard.svg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\partenaires\\Kaspersky.png",
+      "PackagePath": "staticwebassets\\assets\\img\\partenaires\\Kaspersky.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\partenaires\\Microsoft.png",
+      "PackagePath": "staticwebassets\\assets\\img\\partenaires\\Microsoft.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\partenaires\\NetApp.svg",
+      "PackagePath": "staticwebassets\\assets\\img\\partenaires\\NetApp.svg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\partenaires\\Veeam.png",
+      "PackagePath": "staticwebassets\\assets\\img\\partenaires\\Veeam.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\partenaires\\hp.png",
+      "PackagePath": "staticwebassets\\assets\\img\\partenaires\\hp.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\partenaires\\lenovo.png",
+      "PackagePath": "staticwebassets\\assets\\img\\partenaires\\lenovo.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\partenaires\\symantec.png",
+      "PackagePath": "staticwebassets\\assets\\img\\partenaires\\symantec.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\partenaires\\vmware.png",
+      "PackagePath": "staticwebassets\\assets\\img\\partenaires\\vmware.png"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\portfolio\\app-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\app-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\portfolio\\app-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\app-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\portfolio\\app-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\app-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\portfolio\\books-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\books-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\portfolio\\books-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\books-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\portfolio\\books-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\books-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\portfolio\\branding-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\branding-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\portfolio\\branding-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\branding-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\portfolio\\branding-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\branding-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\portfolio\\product-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\product-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\portfolio\\product-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\product-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\portfolio\\product-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\product-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\services.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\services.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\team\\moi.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\team\\moi.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\team\\team-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\team\\team-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\team\\team-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\team\\team-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\team\\team-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\team\\team-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\team\\team-4.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\team\\team-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\testimonials\\testimonials-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\testimonials\\testimonials-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\testimonials\\testimonials-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\testimonials\\testimonials-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\testimonials\\testimonials-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\testimonials\\testimonials-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\testimonials\\testimonials-4.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\testimonials\\testimonials-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\img\\testimonials\\testimonials-5.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\testimonials\\testimonials-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\js\\main.js",
+      "PackagePath": "staticwebassets\\assets\\js\\main.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\scss\\Readme.txt",
+      "PackagePath": "staticwebassets\\assets\\scss\\Readme.txt"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\aos\\aos.cjs.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\aos\\aos.cjs.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\aos\\aos.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\aos\\aos.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\aos\\aos.esm.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\aos\\aos.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\aos\\aos.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\aos\\aos.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\aos\\aos.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\aos\\aos.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.json",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.json"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.scss",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.scss"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff2",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff2"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\css\\prb.txt",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\prb.txt"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\glightbox\\css\\glightbox.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\glightbox\\css\\glightbox.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\glightbox\\css\\glightbox.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\glightbox\\css\\glightbox.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\glightbox\\js\\glightbox.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\glightbox\\js\\glightbox.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\glightbox\\js\\glightbox.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\glightbox\\js\\glightbox.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\imagesloaded\\imagesloaded.pkgd.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\imagesloaded\\imagesloaded.pkgd.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\isotope-layout\\isotope.pkgd.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\isotope-layout\\isotope.pkgd.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\isotope-layout\\isotope.pkgd.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\isotope-layout\\isotope.pkgd.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\php-email-form\\validate.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\php-email-form\\validate.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\purecounter\\purecounter_vanilla.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\purecounter\\purecounter_vanilla.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\purecounter\\purecounter_vanilla.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\purecounter\\purecounter_vanilla.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\swiper\\swiper-bundle.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\swiper\\swiper-bundle.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\swiper\\swiper-bundle.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\swiper\\swiper-bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\assets\\vendor\\swiper\\swiper-bundle.min.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\swiper\\swiper-bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\uploads\\06919656-9590-465a-b6f7-776692134900_soufiane az204.pdf",
+      "PackagePath": "staticwebassets\\uploads\\06919656-9590-465a-b6f7-776692134900_soufiane az204.pdf"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\uploads\\173c14ad-4e4f-4581-a062-c62a99d21cd1_Attestation.pdf",
+      "PackagePath": "staticwebassets\\uploads\\173c14ad-4e4f-4581-a062-c62a99d21cd1_Attestation.pdf"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\uploads\\3518f585-d16e-4d83-a0a9-999b0d746671_Fiche d'association.pdf",
+      "PackagePath": "staticwebassets\\uploads\\3518f585-d16e-4d83-a0a9-999b0d746671_Fiche d'association.pdf"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\uploads\\46a287d3-d299-4fa9-90d3-cbd99ebdef42_soufiane dp203.pdf",
+      "PackagePath": "staticwebassets\\uploads\\46a287d3-d299-4fa9-90d3-cbd99ebdef42_soufiane dp203.pdf"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\uploads\\84fb70e8-ffec-4420-8dd1-788f57943619_soufiane az204.pdf",
+      "PackagePath": "staticwebassets\\uploads\\84fb70e8-ffec-4420-8dd1-788f57943619_soufiane az204.pdf"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\uploads\\86e45f8f-23de-435e-8c7c-0d9e60e49e61_Programme rabat creative.pdf",
+      "PackagePath": "staticwebassets\\uploads\\86e45f8f-23de-435e-8c7c-0d9e60e49e61_Programme rabat creative.pdf"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\uploads\\afeb716a-99e8-422f-9175-aa7e66a4d3a6_soufiane az204 (1).pdf",
+      "PackagePath": "staticwebassets\\uploads\\afeb716a-99e8-422f-9175-aa7e66a4d3a6_soufiane az204 (1).pdf"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\uploads\\b7e25dfa-7778-4914-97c5-1cab16daf89c_soufiane az204.pdf",
+      "PackagePath": "staticwebassets\\uploads\\b7e25dfa-7778-4914-97c5-1cab16daf89c_soufiane az204.pdf"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\uploads\\c3662ce3-1dc6-4f91-868b-8c9de3a156dd_قائمة المدعوين للمقابلة الشفوي (2).pdf",
+      "PackagePath": "staticwebassets\\uploads\\c3662ce3-1dc6-4f91-868b-8c9de3a156dd_قائمة المدعوين للمقابلة الشفوي (2).pdf"
+    },
+    {
+      "Id": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\wwwroot\\uploads\\ffb8e9b4-53ec-415c-bbb5-c0539f3526be_reçu de paiment.pdf",
+      "PackagePath": "staticwebassets\\uploads\\ffb8e9b4-53ec-415c-bbb5-c0539f3526be_reçu de paiment.pdf"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ECS_Informatique.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ECS_Informatique.props",
+      "PackagePath": "build\\ECS_Informatique.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ECS_Informatique.props",
+      "PackagePath": "buildMultiTargeting\\ECS_Informatique.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ECS_Informatique.props",
+      "PackagePath": "buildTransitive\\ECS_Informatique.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

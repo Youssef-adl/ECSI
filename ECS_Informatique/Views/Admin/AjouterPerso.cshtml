@@ -1,0 +1,250 @@
+﻿@model ECS_Informatique.ViewModel.Personnelle
+
+@{
+    ViewData["Title"] = "Ajouter un nouveau membre";
+}
+
+<style>
+     /* Main Form Styling */
+.php-email-form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.php-email-form h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+    
+}
+
+.php-email-form .form-label {
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.php-email-form .form-control,
+.php-email-form .form-select {
+    height: 48px;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    color: #333;
+    transition: all 0.3s ease;
+    box-shadow: none;
+}
+
+.php-email-form .form-control:focus,
+.php-email-form .form-select:focus {
+    border-color: #18D26E;
+    box-shadow: 0 0 0 0.25rem rgba(24, 210, 110, 0.25);
+}
+
+.php-email-form textarea.form-control {
+    height: auto;
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Button Styling */
+.php-email-form .btn-primary {
+    background-color: #18D26E;
+    border-color: #18D26E;
+    padding: 10px 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.php-email-form .btn-primary:hover {
+    background-color: #15b85f;
+    border-color: #15b85f;
+    transform: translateY(-2px);
+}
+
+.php-email-form .btn-secondary {
+    padding: 10px 30px;
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+/* Competences Section */
+#competences-container {
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 10px;
+}
+
+.input-group .btn {
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-success {
+    background-color: #18D26E;
+    border-color: #18D26E;
+}
+
+.btn-success:hover {
+    background-color: #15b85f;
+    border-color: #15b85f;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+ .php-email-form .error-message4 {
+    display: none;
+    background: #df1529;
+    color: #ffffff;
+    text-align: left;
+    padding: 15px;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+
+
+.php-email-form .sent-message4 {
+    display: none;
+    color: #ffffff;
+    background: #059652;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+
+/* Form Group Spacing */
+.form-group.mb-3 {
+    margin-bottom: 1.5rem !important;
+}
+
+/* Responsive Adjustments */
+@@media (max-width: 768px) {
+    .php-email-form {
+        padding: 20px;
+    }
+    
+    .php-email-form .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .php-email-form .btn-secondary {
+        margin-left: 0;
+    }
+}
+</style>
+
+<center><h2>@ViewData["Title"]</h2></center><br>
+
+
+<form action="AjouterPerso" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="300" id="contactForm">
+
+    @Html.AntiForgeryToken()
+
+    <input type="hidden" name="IsActif" value="oui" />
+    
+    <div class="form-group mb-3">
+        <label for="Nom_complet" class="form-label">Nom et Prénom</label>
+        <input type="text" name="Nom_complet" class="form-control" required/>
+        
+    </div>
+    
+    <div class="form-group mb-3">
+        <label for="Email" class="form-label">Email</label>
+        <input name="Email" class="form-control" type="email" required/>
+       
+    </div>
+    
+    <div class="form-group mb-3">
+        <label for="Password" class="form-label">Mot de passe</label>
+        <input name="Password" class="form-control" type="password" required/>
+       
+    </div>
+    
+    <div class="form-group mb-3">
+        <label for="Role" class="form-label"></label>
+        <select name="Role" class="form-select">
+            <option value="">-- Sélectionnez un rôle --</option>
+            <option value="Admin">Admin</option>
+            <option value="Responsable">Responsable</option>
+            <option value="Assistant">Assistant</option>
+        </select>
+        
+    </div>
+    
+    <div class="form-group">
+        <div class="error-message4" style="display:none;">Errour</div>
+           <div class="sent-message4" style="display:none;">Ton demande est bien reçu. Merci!</div>
+        <button id="btn-dmnd" type="submit" class="btn btn-primary">Ajouter</button>
+        <a asp-action="ListePerso" class="btn btn-secondary">Annuler</a>
+    </div>
+</form>
+
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+        $(document).ready(function() {
+    $('#contactForm').submit(function(e) {
+        e.preventDefault();
+        
+        var form = $(this);
+        var formData = new FormData(form[0]);
+        
+        // Show loading state
+        var submitButton = $('#btn-dmnd');
+        var originalButtonText = submitButton.text();
+        submitButton.prop('disabled', true).text('Envoi en cours...');
+        
+        $.ajax({
+            url: form.attr('action'),
+            type: 'POST',
+            data: formData,
+            processData: false,
+            contentType: false,
+            success: function(response) {
+                if (response.success) {
+                    submitButton.hide();
+                    $('.error-message4').hide();
+                    $('.sent-message4').text(response.message).show();
+                    form[0].reset();
+
+                    setTimeout(function() {
+        window.location.href = '@Url.Action("ListePerso")';
+    }, 2000); 
+                } else {
+                    showError(response.errors || ["Une erreur s'est produite"]);
+                }
+            },
+            error: function(xhr) {
+                var errorMsg = ["Erreur lors de l'envoi"];
+                if (xhr.responseJSON && xhr.responseJSON.errors) {
+                    errorMsg = xhr.responseJSON.errors;
+                }
+                showError(errorMsg);
+            },
+            complete: function() {
+                submitButton.prop('disabled', false).text(originalButtonText);
+            }
+        });
+        
+        function showError(errors) {
+            $('.sent-message4').hide();
+            $('.error-message4').html(errors.join('<br>')).show();
+        }
+    });
+});
+    </script>

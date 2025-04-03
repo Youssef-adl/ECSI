@@ -1,0 +1,100 @@
+﻿@model IEnumerable<ECS_Informatique.ViewModel.DemandeLibre>
+
+@{
+    ViewData["Title"] = "Liste des Demandes spontanée";
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+<style>
+    .table th, .table td {
+        vertical-align: middle;
+    }
+    .btn-sm {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.875rem;
+    }
+</style>
+
+<div class="container mt-4">
+    <h2>@ViewData["Title"]</h2>
+    
+    <!-- Filter Form -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <form method="get" class="row g-3 align-items-end">
+                <div class="col-md-5">
+                    <label for="yearFilter" class="mr-2">Filtrer par année:</label>
+                    <select class="form-control" id="yearFilter" name="yearFilter" asp-items="ViewBag.Years">
+                        <option value="">Toutes les années</option>
+                    </select>
+                </div>
+                <div class="col-md-5">
+                    <label for="jobTypeFilter" class="mr-2">Type de demande:</label>
+                    <select class="form-control" id="jobTypeFilter" name="jobTypeFilter">
+                        <option value="emploi" selected="@(ViewBag.JobTypeFilter == "emploi")">Emploi</option>
+                        <option value="stage" selected="@(ViewBag.JobTypeFilter == "stage")">Stage</option>
+                    </select>
+                </div>
+                <div class="col-md-2 d-flex align-items-end">
+                    <button type="submit" class="btn btn-primary me-2">Filtrer</button>
+                    <a href="@Url.Action("ListeDemandesLibre")" class="btn btn-secondary">Réinitialiser</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Demandes Table -->
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead class="thead-dark">
+                <tr>
+                    <th>Nom et Prénom</th>
+                    <th>Email</th>
+                    <th>Téléphone</th>
+                    <th>Type</th>
+                    <th>Poste recherché</th>
+                    <th>Date de soumission</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@Html.DisplayFor(modelItem => item.Name)</td>
+                        <td>
+                            <a href="mailto:@item.Email">@item.Email</a>
+                        </td>
+                        <td>
+                            <a href="tel:@item.Phone" class="text-nowrap">
+                                <i class="fas fa-phone-alt mr-1"></i> @item.Phone
+                            </a>
+                        </td>
+                        <td>@(item.JobType == "emploi" ? "Emploi" : "Stage")</td>
+                        <td>@item.Poste</td>
+                        <td>@item.Date_demande.ToString("dd/MM/yyyy HH:mm")</td>
+                        <td>
+                            @if (!string.IsNullOrEmpty(item.CVPath))
+                            {
+                                <a href="@Url.Action("OpenCVLibre", new { id = item.Id_demandeLibre })" class="btn btn-sm btn-info" target="_blank">
+                                    <i class="fas fa-file-pdf"></i> Voir CV
+                                </a>
+                            }
+                            else
+                            {
+                                <span class="text-muted">CV non disponible</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            Aucune demande trouvée avec les critères de filtrage actuels.
+        </div>
+    }
+</div>
