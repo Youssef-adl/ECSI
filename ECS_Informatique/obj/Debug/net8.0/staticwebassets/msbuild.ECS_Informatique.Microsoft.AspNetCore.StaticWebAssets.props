@@ -3616,6 +3616,70 @@
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\46a287d3-d299-4fa9-90d3-cbd99ebdef42_soufiane dp203.pdf))</OriginalItemSpec>
     </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\69c7b079-e59f-464b-bac1-662546b1ee4b_ReportName - 2025-04-04T110542.144.pdf))">
+      <SourceType>Package</SourceType>
+      <SourceId>ECS_Informatique</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/ECS_Informatique</BasePath>
+      <RelativePath>uploads/69c7b079-e59f-464b-bac1-662546b1ee4b_ReportName - 2025-04-04T110542.144.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\69c7b079-e59f-464b-bac1-662546b1ee4b_ReportName - 2025-04-04T110542.144.pdf))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\745f4c0d-55c2-4f3f-b362-178ad67990e2_AZ-700 V13.95 (1).pdf))">
+      <SourceType>Package</SourceType>
+      <SourceId>ECS_Informatique</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/ECS_Informatique</BasePath>
+      <RelativePath>uploads/745f4c0d-55c2-4f3f-b362-178ad67990e2_AZ-700 V13.95 (1).pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\745f4c0d-55c2-4f3f-b362-178ad67990e2_AZ-700 V13.95 (1).pdf))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\7bfadfbd-f9f8-448d-9802-61b0b7fde1a7_Transcription - mohamedessalehi-0144 _ Microsoft Learn.pdf))">
+      <SourceType>Package</SourceType>
+      <SourceId>ECS_Informatique</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/ECS_Informatique</BasePath>
+      <RelativePath>uploads/7bfadfbd-f9f8-448d-9802-61b0b7fde1a7_Transcription - mohamedessalehi-0144 _ Microsoft Learn.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\7bfadfbd-f9f8-448d-9802-61b0b7fde1a7_Transcription - mohamedessalehi-0144 _ Microsoft Learn.pdf))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\7dabbc81-a468-40c3-9d23-650f97611036_AZ-700 V13.95 (1).pdf))">
+      <SourceType>Package</SourceType>
+      <SourceId>ECS_Informatique</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/ECS_Informatique</BasePath>
+      <RelativePath>uploads/7dabbc81-a468-40c3-9d23-650f97611036_AZ-700 V13.95 (1).pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\7dabbc81-a468-40c3-9d23-650f97611036_AZ-700 V13.95 (1).pdf))</OriginalItemSpec>
+    </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\84fb70e8-ffec-4420-8dd1-788f57943619_soufiane az204.pdf))">
       <SourceType>Package</SourceType>
       <SourceId>ECS_Informatique</SourceId>
@@ -3664,6 +3728,22 @@
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\afeb716a-99e8-422f-9175-aa7e66a4d3a6_soufiane az204 (1).pdf))</OriginalItemSpec>
     </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\b6797de8-8aac-4c22-8e1f-b22de789406d_AZ-700 V13.95 (1).pdf))">
+      <SourceType>Package</SourceType>
+      <SourceId>ECS_Informatique</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/ECS_Informatique</BasePath>
+      <RelativePath>uploads/b6797de8-8aac-4c22-8e1f-b22de789406d_AZ-700 V13.95 (1).pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\b6797de8-8aac-4c22-8e1f-b22de789406d_AZ-700 V13.95 (1).pdf))</OriginalItemSpec>
+    </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\b7e25dfa-7778-4914-97c5-1cab16daf89c_soufiane az204.pdf))">
       <SourceType>Package</SourceType>
       <SourceId>ECS_Informatique</SourceId>
@@ -3695,6 +3775,38 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\c3662ce3-1dc6-4f91-868b-8c9de3a156dd_قائمة المدعوين للمقابلة الشفوي (2).pdf))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\e7d08ad9-48dd-46d2-a6f8-6346d0cfe8be_P5.png))">
+      <SourceType>Package</SourceType>
+      <SourceId>ECS_Informatique</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/ECS_Informatique</BasePath>
+      <RelativePath>uploads/e7d08ad9-48dd-46d2-a6f8-6346d0cfe8be_P5.png</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\e7d08ad9-48dd-46d2-a6f8-6346d0cfe8be_P5.png))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\f61824a9-aa9a-4667-8af8-67309286c97c_AZ-700 V13.95 (1).pdf))">
+      <SourceType>Package</SourceType>
+      <SourceId>ECS_Informatique</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/ECS_Informatique</BasePath>
+      <RelativePath>uploads/f61824a9-aa9a-4667-8af8-67309286c97c_AZ-700 V13.95 (1).pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\f61824a9-aa9a-4667-8af8-67309286c97c_AZ-700 V13.95 (1).pdf))</OriginalItemSpec>
     </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\uploads\ffb8e9b4-53ec-415c-bbb5-c0539f3526be_reçu de paiment.pdf))">
       <SourceType>Package</SourceType>

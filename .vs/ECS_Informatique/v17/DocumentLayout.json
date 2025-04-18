@@ -3,44 +3,84 @@
   "WorkspaceRootPath": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\admin\\listecontact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\admin\\listecontact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\admin\\listedemandeslibre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\admin\\listedemandeslibre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\accueil\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\accueil\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\repository\\services\\adminauthorize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\repository\\services\\adminauthorize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\viewmodel\\listenoire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\viewmodel\\listenoire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\viewmodel\\demandeemploi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\viewmodel\\demandeemploi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\viewmodel\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\viewmodel\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\viewmodel\\offer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\viewmodel\\offer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\controllers\\accueilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\controllers\\accueilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\accueil\\carriere.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\accueil\\carriere.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\accueil\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\accueil\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\accueil\\demandelibre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\accueil\\demandelibre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\admin\\listedemandeslibre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\admin\\listedemandeslibre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\admin\\listecontact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\admin\\listecontact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\admin\\ajouteroffer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\admin\\ajouteroffer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\viewmodel\\personnelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\viewmodel\\personnelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\repository\\services\\adminauthorize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\repository\\services\\adminauthorize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\admin\\viewmessage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -63,36 +103,12 @@
       "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\admin\\listeperso.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\viewmodel\\demandeemploi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\viewmodel\\demandeemploi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\viewmodel\\offer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\viewmodel\\offer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\admin\\listeoffers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\admin\\listeoffers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\admin\\ajouteroffer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\admin\\ajouteroffer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\accueil\\carriere.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\accueil\\carriere.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\viewmodel\\offerfilterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\viewmodel\\offerfilterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\viewmodel\\competence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\viewmodel\\competence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\viewmodel\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -101,18 +117,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\viewmodel\\newsletter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\viewmodel\\newsletter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\viewmodel\\personnelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\viewmodel\\personnelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\accueil\\demandelibre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\accueil\\demandelibre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\viewmodel\\offerwithcompetences.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -129,10 +133,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|c:\\users\\hp\\source\\repos\\ecs_informatique\\ecs_informatique\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{B601A0AA-49FA-456F-BDF4-B3280E0CAD68}|ECS_Informatique\\ECS_Informatique.csproj|solutionrelative:ecs_informatique\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -142,50 +142,198 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AdminController.cs",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Controllers\\AdminController.cs",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Controllers\\AdminController.cs",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Controllers\\AdminController.cs",
-              "RelativeToolTip": "ECS_Informatique\\Controllers\\AdminController.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAdAAAA",
+              "DocumentIndex": 1,
+              "Title": "ListeNoire.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\ListeNoire.cs",
+              "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\ListeNoire.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\ListeNoire.cs",
+              "RelativeToolTip": "ECS_Informatique\\ViewModel\\ListeNoire.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAIwCIAAAAzAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-30T10:30:09.733Z",
+              "WhenOpened": "2025-04-18T09:59:48.616Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "ECS_Informatique\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AQIAAIsAAAAAAAAAAAAAAJkAAAAVAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-30T13:27:37.355Z",
+              "DocumentIndex": 4,
+              "Title": "DemandeEmploi.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\DemandeEmploi.cs",
+              "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\DemandeEmploi.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\DemandeEmploi.cs",
+              "RelativeToolTip": "ECS_Informatique\\ViewModel\\DemandeEmploi.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAcwCwAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T21:39:58.542Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Program.cs",
               "RelativeDocumentMoniker": "ECS_Informatique\\Program.cs",
               "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Program.cs",
               "RelativeToolTip": "ECS_Informatique\\Program.cs",
-              "ViewState": "AQIAAAkAAAAAAAAAAAAwwBwAAAAXAAAA",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAACoAAAADAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-03-28T12:03:38.752Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
+              "Title": "Offer.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Offer.cs",
+              "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\Offer.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Offer.cs",
+              "RelativeToolTip": "ECS_Informatique\\ViewModel\\Offer.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAmwDEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T20:36:54.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Contact.cs",
+              "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\Contact.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Contact.cs",
+              "RelativeToolTip": "ECS_Informatique\\ViewModel\\Contact.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAqwB8AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T14:06:59.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ECS_Informatique\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAUwCcAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T13:33:40.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ECS_Informatique\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAAABUAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T12:07:02.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccueilController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Controllers\\AccueilController.cs",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Controllers\\AccueilController.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Controllers\\AccueilController.cs",
+              "RelativeToolTip": "ECS_Informatique\\Controllers\\AccueilController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABQAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T12:48:25.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "ECS_Informatique\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AQIAAHwAAAAAAAAAAAAAAIsAAABHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-30T13:38:21.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "ECS_Informatique\\Controllers\\AdminController.cs",
+              "ViewState": "AQIAADIBAAAAAAAAAAAAACkBAABSAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T10:30:09.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Personnelle.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Personnelle.cs",
+              "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\Personnelle.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Personnelle.cs",
+              "RelativeToolTip": "ECS_Informatique\\ViewModel\\Personnelle.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAxwA8AAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T10:35:03.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Accueil\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Accueil\\Index.cshtml",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Accueil\\Index.cshtml",
+              "RelativeToolTip": "ECS_Informatique\\Views\\Accueil\\Index.cshtml",
+              "ViewState": "AQIAAKQEAAAAAAAAAAAswNAEAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-28T12:59:05.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Carriere.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Accueil\\Carriere.cshtml",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Accueil\\Carriere.cshtml",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Accueil\\Carriere.cshtml",
+              "RelativeToolTip": "ECS_Informatique\\Views\\Accueil\\Carriere.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAGsBAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-28T13:32:37.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DemandeLibre.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Accueil\\DemandeLibre.cshtml",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Accueil\\DemandeLibre.cshtml",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Accueil\\DemandeLibre.cshtml",
+              "RelativeToolTip": "ECS_Informatique\\Views\\Accueil\\DemandeLibre.cshtml",
+              "ViewState": "AQIAABkBAAAAAAAAAAAAAC4BAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-28T13:34:33.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\appsettings.json",
+              "RelativeDocumentMoniker": "ECS_Informatique\\appsettings.json",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\appsettings.json",
+              "RelativeToolTip": "ECS_Informatique\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-28T11:56:40.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "ListeDemandesLibre.cshtml",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListeDemandesLibre.cshtml",
               "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Admin\\ListeDemandesLibre.cshtml",
@@ -193,25 +341,23 @@
               "RelativeToolTip": "ECS_Informatique\\Views\\Admin\\ListeDemandesLibre.cshtml",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-31T16:26:18.994Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-31T16:26:18.994Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "AjouterPerso.cshtml",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\AjouterPerso.cshtml",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Admin\\AjouterPerso.cshtml",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\AjouterPerso.cshtml",
-              "RelativeToolTip": "ECS_Informatique\\Views\\Admin\\AjouterPerso.cshtml",
-              "ViewState": "AQIAAJEAAAAAAAAAAAAAAKEAAABNAAAA",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ECS_Informatique\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAHoAAAAAAAAAAAAAAIoAAAAZAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-30T12:51:10.099Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-30T13:27:37.355Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 15,
               "Title": "ListeContact.cshtml",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListeContact.cshtml",
               "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Admin\\ListeContact.cshtml",
@@ -219,194 +365,11 @@
               "RelativeToolTip": "ECS_Informatique\\Views\\Admin\\ListeContact.cshtml",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAABrAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-04-02T17:06:19.745Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Contact.cs",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Contact.cs",
-              "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\Contact.cs",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Contact.cs",
-              "RelativeToolTip": "ECS_Informatique\\ViewModel\\Contact.cs",
-              "ViewState": "AQIAABcAAAAAAAAAAAAAACcAAAAoAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-28T14:06:59.813Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Accueil\\Index.cshtml",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Accueil\\Index.cshtml",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Accueil\\Index.cshtml",
-              "RelativeToolTip": "ECS_Informatique\\Views\\Accueil\\Index.cshtml",
-              "ViewState": "AQIAAJoEAAAAAAAAAAAAALIEAAAvAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-28T12:59:05.55Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "ECS_Informatique\\Controllers\\AuthController.cs",
-              "ViewState": "AQIAADgAAAAAAAAAAAAAAEQAAAAlAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-30T13:33:40.196Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AdminAuthorize.cs",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Repository\\Services\\AdminAuthorize.cs",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Repository\\Services\\AdminAuthorize.cs",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Repository\\Services\\AdminAuthorize.cs",
-              "RelativeToolTip": "ECS_Informatique\\Repository\\Services\\AdminAuthorize.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA+AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-03T09:14:45.306Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "AccueilController.cs",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Controllers\\AccueilController.cs",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Controllers\\AccueilController.cs",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Controllers\\AccueilController.cs",
-              "RelativeToolTip": "ECS_Informatique\\Controllers\\AccueilController.cs",
-              "ViewState": "AQIAABMAAAAAAAAAAAAAABYAAAAHAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-30T12:48:25.496Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ViewMessage.cshtml",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ViewMessage.cshtml",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Admin\\ViewMessage.cshtml",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ViewMessage.cshtml",
-              "RelativeToolTip": "ECS_Informatique\\Views\\Admin\\ViewMessage.cshtml",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAABEAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-04-02T17:09:09.116Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "DemandeLibre.cs",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\DemandeLibre.cs",
-              "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\DemandeLibre.cs",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\DemandeLibre.cs",
-              "RelativeToolTip": "ECS_Informatique\\ViewModel\\DemandeLibre.cs",
-              "ViewState": "AQIAAA0AAAAAAAAAAAAAwB0AAAAdAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-29T16:43:33.92Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "ListeDemandesOffers.cshtml",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListeDemandesOffers.cshtml",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Admin\\ListeDemandesOffers.cshtml",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListeDemandesOffers.cshtml",
-              "RelativeToolTip": "ECS_Informatique\\Views\\Admin\\ListeDemandesOffers.cshtml",
-              "ViewState": "AQIAAEIAAAAAAAAAAAAYwFIAAABRAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-31T15:10:42.642Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-04-02T17:06:19.745Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
-              "Title": "Offer.cs",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Offer.cs",
-              "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\Offer.cs",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Offer.cs",
-              "RelativeToolTip": "ECS_Informatique\\ViewModel\\Offer.cs",
-              "ViewState": "AQIAAAYAAAAAAAAAAAAAADUAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-29T20:36:54.253Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "Carriere.cshtml",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Accueil\\Carriere.cshtml",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Accueil\\Carriere.cshtml",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Accueil\\Carriere.cshtml",
-              "RelativeToolTip": "ECS_Informatique\\Views\\Accueil\\Carriere.cshtml",
-              "ViewState": "AQIAACABAAAAAAAAAAAAADIBAAACAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-28T13:32:37.377Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ListePerso.cshtml",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListePerso.cshtml",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Admin\\ListePerso.cshtml",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListePerso.cshtml",
-              "RelativeToolTip": "ECS_Informatique\\Views\\Admin\\ListePerso.cshtml",
-              "ViewState": "AQIAAAwAAAAAAAAAAAAAACcAAAA9AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-30T10:57:19.442Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "DemandeEmploi.cs",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\DemandeEmploi.cs",
-              "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\DemandeEmploi.cs",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\DemandeEmploi.cs",
-              "RelativeToolTip": "ECS_Informatique\\ViewModel\\DemandeEmploi.cs",
-              "ViewState": "AQIAABsAAAAAAAAAAAAAADAAAAAdAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-29T21:39:58.542Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "ListeOffers.cshtml",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListeOffers.cshtml",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Admin\\ListeOffers.cshtml",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListeOffers.cshtml",
-              "RelativeToolTip": "ECS_Informatique\\Views\\Admin\\ListeOffers.cshtml",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAHQAAAAUAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-30T15:42:21.21Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Auth\\Login.cshtml",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Auth\\Login.cshtml",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Auth\\Login.cshtml",
-              "RelativeToolTip": "ECS_Informatique\\Views\\Auth\\Login.cshtml",
-              "ViewState": "AQIAABIAAAAAAAAAAAAAAAAAAAAHAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-30T13:38:21.423Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
               "Title": "AjouterOffer.cshtml",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\AjouterOffer.cshtml",
               "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Admin\\AjouterOffer.cshtml",
@@ -414,12 +377,95 @@
               "RelativeToolTip": "ECS_Informatique\\Views\\Admin\\AjouterOffer.cshtml",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAACAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-30T14:56:55.714Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-30T14:56:55.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AjouterPerso.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\AjouterPerso.cshtml",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Admin\\AjouterPerso.cshtml",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\AjouterPerso.cshtml",
+              "RelativeToolTip": "ECS_Informatique\\Views\\Admin\\AjouterPerso.cshtml",
+              "ViewState": "AQIAAI4AAAAAAAAAAIBJwKEAAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-30T12:51:10.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdminAuthorize.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Repository\\Services\\AdminAuthorize.cs",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Repository\\Services\\AdminAuthorize.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Repository\\Services\\AdminAuthorize.cs",
+              "RelativeToolTip": "ECS_Informatique\\Repository\\Services\\AdminAuthorize.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T09:14:45.306Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
+              "Title": "ViewMessage.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ViewMessage.cshtml",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Admin\\ViewMessage.cshtml",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ViewMessage.cshtml",
+              "RelativeToolTip": "ECS_Informatique\\Views\\Admin\\ViewMessage.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-02T17:09:09.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DemandeLibre.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\DemandeLibre.cs",
+              "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\DemandeLibre.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\DemandeLibre.cs",
+              "RelativeToolTip": "ECS_Informatique\\ViewModel\\DemandeLibre.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAuwB0AAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T16:43:33.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ListeDemandesOffers.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListeDemandesOffers.cshtml",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Admin\\ListeDemandesOffers.cshtml",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListeDemandesOffers.cshtml",
+              "RelativeToolTip": "ECS_Informatique\\Views\\Admin\\ListeDemandesOffers.cshtml",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAYwFIAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-31T15:10:42.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ListePerso.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListePerso.cshtml",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Admin\\ListePerso.cshtml",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListePerso.cshtml",
+              "RelativeToolTip": "ECS_Informatique\\Views\\Admin\\ListePerso.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAIBJwCcAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-30T10:57:19.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ListeOffers.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListeOffers.cshtml",
+              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Admin\\ListeOffers.cshtml",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Admin\\ListeOffers.cshtml",
+              "RelativeToolTip": "ECS_Informatique\\Views\\Admin\\ListeOffers.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAHQAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-30T15:42:21.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
               "Title": "OfferFilterViewModel.cs",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\OfferFilterViewModel.cs",
               "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\OfferFilterViewModel.cs",
@@ -427,25 +473,11 @@
               "RelativeToolTip": "ECS_Informatique\\ViewModel\\OfferFilterViewModel.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAvAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-30T15:40:10.754Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-30T15:40:10.754Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Personnelle.cs",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Personnelle.cs",
-              "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\Personnelle.cs",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Personnelle.cs",
-              "RelativeToolTip": "ECS_Informatique\\ViewModel\\Personnelle.cs",
-              "ViewState": "AQIAABUAAAAAAAAAAAAowB4AAAA8AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-30T10:35:03.25Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 28,
               "Title": "Newsletter.cs",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Newsletter.cs",
               "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\Newsletter.cs",
@@ -453,25 +485,11 @@
               "RelativeToolTip": "ECS_Informatique\\ViewModel\\Newsletter.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-29T16:01:04.614Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-29T16:01:04.614Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Competence.cs",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Competence.cs",
-              "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\Competence.cs",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Competence.cs",
-              "RelativeToolTip": "ECS_Informatique\\ViewModel\\Competence.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAEAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-29T21:46:08.409Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 27,
               "Title": "Login.cs",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\Login.cs",
               "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\Login.cs",
@@ -479,38 +497,11 @@
               "RelativeToolTip": "ECS_Informatique\\ViewModel\\Login.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAHAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-30T13:27:05.864Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-30T13:27:05.864Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "DemandeLibre.cshtml",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Accueil\\DemandeLibre.cshtml",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Accueil\\DemandeLibre.cshtml",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Accueil\\DemandeLibre.cshtml",
-              "RelativeToolTip": "ECS_Informatique\\Views\\Accueil\\DemandeLibre.cshtml",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAIAAAAAOAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-28T13:34:33.046Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Models\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "ECS_Informatique\\Models\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Models\\ApplicationDbContext.cs",
-              "RelativeToolTip": "ECS_Informatique\\Models\\ApplicationDbContext.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAA8AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-28T12:07:02.831Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "OfferWithCompetences.cs",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\ViewModel\\OfferWithCompetences.cs",
               "RelativeDocumentMoniker": "ECS_Informatique\\ViewModel\\OfferWithCompetences.cs",
@@ -518,12 +509,11 @@
               "RelativeToolTip": "ECS_Informatique\\ViewModel\\OfferWithCompetences.cs",
               "ViewState": "AQIAAAsAAAAAAAAAAAAcwCwAAABTAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-29T22:59:34.535Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-29T22:59:34.535Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "ECS_Informatique\\Views\\_ViewStart.cshtml",
@@ -531,12 +521,11 @@
               "RelativeToolTip": "ECS_Informatique\\Views\\_ViewStart.cshtml",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-28T13:14:29.886Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-28T13:14:29.886Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "Privacy.cshtml",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\Home\\Privacy.cshtml",
               "RelativeDocumentMoniker": "ECS_Informatique\\Views\\Home\\Privacy.cshtml",
@@ -544,12 +533,11 @@
               "RelativeToolTip": "ECS_Informatique\\Views\\Home\\Privacy.cshtml",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-28T13:15:48.251Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-28T13:15:48.251Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "ECS_Informatique\\Views\\_ViewImports.cshtml",
@@ -557,21 +545,7 @@
               "RelativeToolTip": "ECS_Informatique\\Views\\_ViewImports.cshtml",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-28T13:14:31.893Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\appsettings.json",
-              "RelativeDocumentMoniker": "ECS_Informatique\\appsettings.json",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\ECS_Informatique\\ECS_Informatique\\appsettings.json",
-              "RelativeToolTip": "ECS_Informatique\\appsettings.json",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAABOAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-03-28T11:56:40.046Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-28T13:14:31.893Z"
             }
           ]
         }

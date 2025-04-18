@@ -19,6 +19,7 @@ namespace ECS_Informatique.Models
         public DbSet<Newsletter> Newsletters { get; set; }
         public DbSet<Competence> Competences { get; set; }
         public DbSet<Personnelle> Personnelles { get; set; }
+        public DbSet<ListeNoire> ListesNoire { get; set; }
 
     }
 }

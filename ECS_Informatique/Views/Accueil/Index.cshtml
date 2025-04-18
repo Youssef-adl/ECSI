@@ -1194,65 +1194,97 @@ Dans un contexte de plus en plus exigeant et dans lequel les technologies ne ces
   </script>
 
     <script>
-        $(document).ready(function() {
-            $('#contactForm').submit(function(e) {
+        $(document).ready(function () {
+            $('#contactForm').submit(function (e) {
                 e.preventDefault();
 
-               var form = $(this);
-    var message = $('textarea[name="Message"]').val().replace(/\r?\n/g, '\n');
-    $('textarea[name="Message"]').val(message);
-                
                 var form = $(this);
+                var formData = new FormData(form[0]);
+
+                // Show loading state
+                $('#btn-save').prop('disabled', true).text('Envoi en cours...');
+
                 $.ajax({
                     url: form.attr('action'),
-                    type: form.attr('method'),
-                    data: form.serialize(),
-                    success: function(response) {
+                    type: 'POST', // Explicitly set to POST
+                    data: formData,
+                    processData: false,
+                    contentType: false,
+                    enctype: 'multipart/form-data',
+                    success: function (response) {
                         if (response.success) {
                             $('#btn-save').hide();
                             $('.error-message2').hide();
-                            $('.sent-message2').show();
+                            $('.sent-message2').text(response.message || "Votre message est bien reçu!").show();
                             form[0].reset();
                         } else {
-                            $('.sent-message2').hide();
-                            $('.error-message2').show();
+                            showError(response.errors || ["Une erreur s'est produite"]);
                         }
                     },
-                    error: function() {
-                        $('.sent-message2').hide();
-                        $('.error-message2').show();
+                    error: function (xhr) {
+                        var errorMsg = ["Erreur lors de l'envoi"];
+                        if (xhr.responseJSON && xhr.responseJSON.errors) {
+                            errorMsg = xhr.responseJSON.errors;
+                        }
+                        showError(errorMsg);
+                    },
+                    complete: function () {
+                        $('#btn-save').prop('disabled', false).text('Envoyer');
                     }
                 });
+
+                function showError(errors) {
+                    $('.sent-message2').hide();
+                    $('.error-message2').html(errors.join('<br>')).show();
+                }
             });
         });
     </script>
 
-     <script>
-        $(document).ready(function() {
-            $('#newsForm').submit(function(e) {
+    <script>
+        $(document).ready(function () {
+            $('#newsForm').submit(function (e) {
                 e.preventDefault();
-                
+
                 var form = $(this);
+                var formData = new FormData(form[0]);
+
+                // Show loading state
+                $('#btn-news').prop('disabled', true).text('Envoi en cours...');
+
                 $.ajax({
                     url: form.attr('action'),
-                    type: form.attr('method'),
-                    data: form.serialize(),
-                    success: function(response) {
+                    type: 'POST', // Explicitly set to POST
+                    data: formData,
+                    processData: false,
+                    contentType: false,
+                    enctype: 'multipart/form-data',
+                    success: function (response) {
                         if (response.success) {
                             $('#btn-news').hide();
                             $('.error-message3').hide();
-                            $('.sent-message3').show();
+                            $('.sent-message3').text(response.message || "Votre Inscription a été envoyée avec succès!").show();
                             form[0].reset();
                         } else {
-                            $('.sent-message3').hide();
-                            $('.error-message3').show();
+                            showError(response.errors || ["Une erreur s'est produite"]);
                         }
                     },
-                    error: function() {
-                        $('.sent-message3').hide();
-                        $('.error-message3').show();
+                    error: function (xhr) {
+                        var errorMsg = ["Erreur lors de l'envoi"];
+                        if (xhr.responseJSON && xhr.responseJSON.errors) {
+                            errorMsg = xhr.responseJSON.errors;
+                        }
+                        showError(errorMsg);
+                    },
+                    complete: function () {
+                        $('#btn-news').prop('disabled', false).text('Envoyer');
                     }
                 });
+
+                function showError(errors) {
+                    $('.sent-message3').hide();
+                    $('.error-message3').html(errors.join('<br>')).show();
+                }
             });
         });
     </script>

@@ -167,3 +167,4 @@ C:\Users\hp\source\repos\ECS_Informatique\ECS_Informatique\obj\Debug\net8.0\ECS_
 C:\Users\hp\source\repos\ECS_Informatique\ECS_Informatique\obj\Debug\net8.0\ECS_Informatique.genruntimeconfig.cache
 C:\Users\hp\source\repos\ECS_Informatique\ECS_Informatique\obj\Debug\net8.0\ref\ECS_Informatique.dll
 C:\Users\hp\source\repos\ECS_Informatique\ECS_Informatique\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\hp\source\repos\ECS_Informatique\ECS_Informatique\obj\Debug\net8.0\ECS_Informatique.sourcelink.json

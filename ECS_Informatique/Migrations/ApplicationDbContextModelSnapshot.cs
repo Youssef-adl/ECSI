@@ -160,6 +160,47 @@ namespace ECS_Informatique.Migrations
                     b.ToTable("DemandesLibre");
                 });
 
+            modelBuilder.Entity("ECS_Informatique.ViewModel.ListeNoire", b =>
+                {
+                    b.Property<int>("IdListeNoire")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("IdListeNoire"));
+
+                    b.Property<DateTime>("DateBan")
+                        .HasColumnType("datetime");
+
+                    b.Property<DateTime?>("DateExpirationBan")
+                        .HasColumnType("datetime");
+
+                    b.Property<string>("EmailTente")
+                        .HasColumnType("varchar(255)");
+
+                    b.Property<string>("IpAddress")
+                        .IsRequired()
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<string>("LocalisationMap")
+                        .IsRequired()
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<int>("NombreTentatives")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Raison")
+                        .IsRequired()
+                        .HasColumnType("varchar(255)");
+
+                    b.Property<string>("TypeAttaque")
+                        .IsRequired()
+                        .HasColumnType("varchar(200)");
+
+                    b.HasKey("IdListeNoire");
+
+                    b.ToTable("ListesNoire");
+                });
+
             modelBuilder.Entity("ECS_Informatique.ViewModel.Newsletter", b =>
                 {
                     b.Property<int>("Id_Newsletter")
