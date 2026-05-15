@@ -2,6 +2,7 @@ using Microsoft.EntityFrameworkCore;
 using ECS_Informatique.Models;
 using Microsoft.Extensions.Caching.Memory;
 using Microsoft.AspNetCore.HttpOverrides;
+using static ECS_Informatique.Controllers.AuthController;
 
 
 var builder = WebApplication.CreateBuilder(args);
@@ -17,10 +18,14 @@ builder.Services.AddSession(options =>
 builder.Services.AddHttpContextAccessor();
 builder.Services.AddMemoryCache();
 builder.Services.AddSingleton<MemoryCache>();
+
+
+
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 //builder.Services.AddTransient<IEmailSender, EmailSender>();
 var app = builder.Build();
+
 
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
@@ -30,6 +35,13 @@ if (!app.Environment.IsDevelopment())
     app.UseHsts();
 }
 
+app.Use(async (context, next) =>
+{
+    context.Response.Headers.Append("X-Frame-Options", "DENY"); // Anti-clickjacking
+    context.Response.Headers.Append("X-Content-Type-Options", "nosniff");
+    context.Response.Headers.Append("Referrer-Policy", "strict-origin-when-cross-origin");
+    await next();
+});
 app.UseHttpsRedirection();
 app.UseStaticFiles();
 
@@ -44,6 +56,6 @@ app.UseForwardedHeaders(new ForwardedHeadersOptions
 
 app.MapControllerRoute(
     name: "default",
-    pattern: "{controller=Accueil}/{action=Index}/{id?}");
+    pattern: "{controller=Home}/{action=Index}/{id?}");
 
 app.Run();

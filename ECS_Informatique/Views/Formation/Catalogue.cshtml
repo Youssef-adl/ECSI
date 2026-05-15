@@ -1,0 +1,161 @@
+@{
+    ViewData["Title"] = "Catalogue de Formation";
+}
+
+<main class="page-transition">
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [01] HERO CATALOGUE                         -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="hero-editorial d-flex align-items-center" style="min-height: 40vh; background: var(--ms-gray-50);">
+        <div class="ms-container position-relative z-index-1">
+            <div class="row">
+                <div class="col-lg-8 reveal">
+                    <span class="hero-eyebrow mb-3 d-inline-block">Notre Catalogue</span>
+                    <h1 class="display-4 fw-bold mb-4 text-dark letter-spacing-tight">Découvrez notre offre de formation</h1>
+                    <p class="hero-lead text-muted pe-lg-5">
+                        ECS Informatique offre un ensemble de formations qui sauront répondre à vos besoins. L’heure est arrivée de vous présenter notre nouvelle offre, enrichie des dernières technologies.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [02] CE QUE NOUS OFFRONS (GRID)             -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="ms-section">
+        <div class="section-number">01</div>
+        <div class="ms-container">
+            <div class="row mb-5">
+                <div class="col-lg-8 reveal">
+                    <span class="section-label">Domaines</span>
+                    <h2 class="display-6 fw-bold mt-3 mb-4">Ce que nous offrons</h2>
+                    <p class="text-muted">Parcourez nos catégories de formations professionnelles.</p>
+                </div>
+            </div>
+
+            <div class="row g-4 reveal reveal-delay-1">
+                <!-- Microsoft Office -->
+                <div class="col-md-6 col-lg-4">
+                    <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="text-decoration-none">
+                        <div class="ms-card h-100 p-4 border-fine hover-lift bg-white">
+                            <div class="icon-box mb-4 bg-light text-primary"><i class="bi bi-file-earmark-word"></i></div>
+                            <h3 class="h5 fw-bold text-dark mb-3">Microsoft Office</h3>
+                            <p class="text-muted small mb-0">Maîtrisez les outils bureautiques essentiels pour accroître votre productivité au quotidien.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Poste de travail -->
+                <div class="col-md-6 col-lg-4">
+                    <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="text-decoration-none">
+                        <div class="ms-card h-100 p-4 border-fine hover-lift bg-white">
+                            <div class="icon-box mb-4 bg-light text-primary"><i class="bi bi-laptop"></i></div>
+                            <h3 class="h5 fw-bold text-dark mb-3">Poste de travail Windows Client</h3>
+                            <p class="text-muted small mb-0">Déploiement, configuration et gestion avancée des environnements de bureau Windows.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Office 365 -->
+                <div class="col-md-6 col-lg-4">
+                    <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="text-decoration-none">
+                        <div class="ms-card h-100 p-4 border-fine hover-lift bg-white">
+                            <div class="icon-box mb-4 bg-light text-primary"><i class="bi bi-cloud"></i></div>
+                            <h3 class="h5 fw-bold text-dark mb-3">Microsoft Office 365</h3>
+                            <p class="text-muted small mb-0">Découvrez la puissance du Cloud avec les outils de collaboration et de productivité d'Office 365.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- System Center -->
+                <div class="col-md-6 col-lg-4">
+                    <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="text-decoration-none">
+                        <div class="ms-card h-100 p-4 border-fine hover-lift bg-white">
+                            <div class="icon-box mb-4 bg-light text-primary"><i class="bi bi-gear-wide-connected"></i></div>
+                            <h3 class="h5 fw-bold text-dark mb-3">System Center</h3>
+                            <p class="text-muted small mb-0">Gestion centralisée des infrastructures, surveillance et automatisation des centres de données.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Azure -->
+                <div class="col-md-6 col-lg-4">
+                    <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="text-decoration-none">
+                        <div class="ms-card h-100 p-4 border-fine hover-lift bg-white">
+                            <div class="icon-box mb-4 bg-light text-primary"><i class="bi bi-clouds"></i></div>
+                            <h3 class="h5 fw-bold text-dark mb-3">Microsoft Azure</h3>
+                            <p class="text-muted small mb-0">Architecture, administration et développement de solutions Cloud évolutives avec Azure.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Windows Server -->
+                <div class="col-md-6 col-lg-4">
+                    <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="text-decoration-none">
+                        <div class="ms-card h-100 p-4 border-fine hover-lift bg-white">
+                            <div class="icon-box mb-4 bg-light text-primary"><i class="bi bi-server"></i></div>
+                            <h3 class="h5 fw-bold text-dark mb-3">Windows 2012 / 2016 / 2019</h3>
+                            <p class="text-muted small mb-0">Installation, stockage, virtualisation et mise en réseau des serveurs d'entreprise.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Dev App -->
+                <div class="col-md-6 col-lg-4">
+                    <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="text-decoration-none">
+                        <div class="ms-card h-100 p-4 border-fine hover-lift bg-white">
+                            <div class="icon-box mb-4 bg-light text-primary"><i class="bi bi-code-slash"></i></div>
+                            <h3 class="h5 fw-bold text-dark mb-3">Développement d'application</h3>
+                            <p class="text-muted small mb-0">Conception et création d'applications modernes, .NET, web et mobiles.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- DB -->
+                <div class="col-md-6 col-lg-4">
+                    <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="text-decoration-none">
+                        <div class="ms-card h-100 p-4 border-fine hover-lift bg-white">
+                            <div class="icon-box mb-4 bg-light text-primary"><i class="bi bi-database"></i></div>
+                            <h3 class="h5 fw-bold text-dark mb-3">Base de données</h3>
+                            <p class="text-muted small mb-0">Administration SQL Server, développement de bases de données et Business Intelligence.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Exchange -->
+                <div class="col-md-6 col-lg-4">
+                    <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="text-decoration-none">
+                        <div class="ms-card h-100 p-4 border-fine hover-lift bg-white">
+                            <div class="icon-box mb-4 bg-light text-primary"><i class="bi bi-envelope-open"></i></div>
+                            <h3 class="h5 fw-bold text-dark mb-3">Messagerie / Exchange Server</h3>
+                            <p class="text-muted small mb-0">Conception, déploiement et administration d'environnements de messagerie d'entreprise.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Collaboratif -->
+                <div class="col-md-6 col-lg-4">
+                    <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="text-decoration-none">
+                        <div class="ms-card h-100 p-4 border-fine hover-lift bg-white">
+                            <div class="icon-box mb-4 bg-light text-primary"><i class="bi bi-people"></i></div>
+                            <h3 class="h5 fw-bold text-dark mb-3">Travail collaboratif</h3>
+                            <p class="text-muted small mb-0">Outils et méthodes pour optimiser la communication et la productivité en équipe.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Sharepoint -->
+                <div class="col-md-6 col-lg-4">
+                    <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="text-decoration-none">
+                        <div class="ms-card h-100 p-4 border-fine hover-lift bg-white">
+                            <div class="icon-box mb-4 bg-light text-primary"><i class="bi bi-diagram-3"></i></div>
+                            <h3 class="h5 fw-bold text-dark mb-3">Sharepoint on-line</h3>
+                            <p class="text-muted small mb-0">Création de portails intranet, gestion documentaire et automatisation de processus métier.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>

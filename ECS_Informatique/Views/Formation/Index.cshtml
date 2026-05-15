@@ -1,0 +1,229 @@
+@{
+    ViewData["Title"] = "Formation - Centre & Planning";
+}
+
+<main class="page-transition">
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [01] HERO FORMATION                         -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="hero-editorial d-flex align-items-center" style="min-height: 50vh; background: var(--ms-gray-50);">
+        <div class="ms-container position-relative z-index-1">
+            <div class="row">
+                <div class="col-lg-8 reveal">
+                    <span class="hero-eyebrow mb-3 d-inline-block">ECS Formation</span>
+                    <h1 class="display-3 fw-bold mb-4 text-dark letter-spacing-tight">Développez votre potentiel avec nos experts.</h1>
+                    <p class="hero-lead text-muted pe-lg-5">
+                        Vous souhaitez découvrir une nouvelle technologie Microsoft, préparer votre Certification, démarrer une nouvelle carrière ou améliorer votre potentiel professionnel ? Appuyez-vous sur nos formations pour atteindre vos objectifs.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [02] CENTRE DE FORMATION                    -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="centre" class="ms-section">
+        <div class="ms-container">
+            <div class="row mb-5">
+                <div class="col-lg-10 mx-auto text-center reveal">
+                    <span class="section-label">Centre de Formation</span>
+                    <h2 class="display-6 fw-bold mt-3">L'excellence au service de votre carrière.</h2>
+                    <div class="accent-rule mx-auto mt-4"></div>
+                    <p class="lead mt-4 text-muted">
+                        ECS Informatique vous propose des parcours de formation adaptés sur les dernières versions phares des technologies de l'information. Nos formateurs certifiés vous accompagnent dans votre montée en compétences.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [03] PLANNING / CALENDRIER                  -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="planning" class="ms-section bg-light border-top-fine">
+        <div class="ms-container">
+            <div class="row mb-5">
+                <div class="col-lg-8 reveal">
+                    <span class="section-label">Planning</span>
+                    <h2 class="display-6 fw-bold mt-3 mb-4">Calendrier des Sessions</h2>
+                    <p class="text-muted">Découvrez nos prochaines sessions de formation et inscrivez-vous en ligne.</p>
+                </div>
+            </div>
+
+            <div class="row reveal reveal-delay-1">
+                <div class="col-12">
+                    <div class="table-responsive bg-white ms-card p-4 shadow-sm border-fine">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="bg-light">
+                                <tr>
+                                    <th class="text-primary small fw-bold text-uppercase py-3">Réf</th>
+                                    <th class="text-primary small fw-bold text-uppercase py-3">Désignation</th>
+                                    <th class="text-primary small fw-bold text-uppercase py-3 text-center">Jours</th>
+                                    <th class="text-primary small fw-bold text-uppercase py-3">Début</th>
+                                    <th class="text-primary small fw-bold text-uppercase py-3">Fin</th>
+                                    <th class="text-primary small fw-bold text-uppercase py-3 text-end">Prix (HT)</th>
+                                    <th class="py-3"></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Ligne MS2019 -->
+                                <tr>
+                                    <td class="fw-bold" style="color: var(--ms-accent);">MS2019</td>
+                                    <td class="fw-bold text-dark">Formation sur la bureautique: MS Office 2019</td>
+                                    <td class="text-center text-muted">3</td>
+                                    <td class="text-muted small">15/01/2022</td>
+                                    <td class="text-muted small">17/01/2022</td>
+                                    <td class="fw-bold text-end">2700 MAD</td>
+                                    <td class="text-end">
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-outline-primary rounded-pill me-2" title="Programme"><i class="bi bi-file-earmark-text"></i></a>
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-primary rounded-pill" title="S'inscrire"><i class="bi bi-person-plus"></i></a>
+                                    </td>
+                                </tr>
+                                <!-- Ligne MP108 -->
+                                <tr>
+                                    <td class="fw-bold" style="color: var(--ms-accent);">MP108</td>
+                                    <td class="fw-bold text-dark">Gestion de Projets Ms Project 2019</td>
+                                    <td class="text-center text-muted">2</td>
+                                    <td class="text-muted small">18/01/2022</td>
+                                    <td class="text-muted small">19/01/2022</td>
+                                    <td class="fw-bold text-end">2400 MAD</td>
+                                    <td class="text-end">
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-outline-primary rounded-pill me-2"><i class="bi bi-file-earmark-text"></i></a>
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-primary rounded-pill"><i class="bi bi-person-plus"></i></a>
+                                    </td>
+                                </tr>
+                                <!-- Ligne MSEXC2019 -->
+                                <tr>
+                                    <td class="fw-bold" style="color: var(--ms-accent);">MSEXC2019</td>
+                                    <td class="fw-bold text-dark">Formation Avancée sur Excel 2019</td>
+                                    <td class="text-center text-muted">2</td>
+                                    <td class="text-muted small">25/01/2022</td>
+                                    <td class="text-muted small">26/01/2022</td>
+                                    <td class="fw-bold text-end">1800 MAD</td>
+                                    <td class="text-end">
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-outline-primary rounded-pill me-2"><i class="bi bi-file-earmark-text"></i></a>
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-primary rounded-pill"><i class="bi bi-person-plus"></i></a>
+                                    </td>
+                                </tr>
+                                <!-- Ligne M10986 -->
+                                <tr>
+                                    <td class="fw-bold" style="color: var(--ms-accent);">M10986</td>
+                                    <td class="fw-bold text-dark">Mise à jour vers SQL Server 2019</td>
+                                    <td class="text-center text-muted">5</td>
+                                    <td class="text-muted small">05/02/2022</td>
+                                    <td class="text-muted small">09/02/2022</td>
+                                    <td class="fw-bold text-end">5000 MAD</td>
+                                    <td class="text-end">
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-outline-primary rounded-pill me-2"><i class="bi bi-file-earmark-text"></i></a>
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-primary rounded-pill"><i class="bi bi-person-plus"></i></a>
+                                    </td>
+                                </tr>
+                                <!-- Ligne Ms2019 Word -->
+                                <tr>
+                                    <td class="fw-bold" style="color: var(--ms-accent);">MS2019</td>
+                                    <td class="fw-bold text-dark">Formation Avancée sur Word 2019</td>
+                                    <td class="text-center text-muted">2</td>
+                                    <td class="text-muted small">15/02/2022</td>
+                                    <td class="text-muted small">16/02/2022</td>
+                                    <td class="fw-bold text-end">1800 MAD</td>
+                                    <td class="text-end">
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-outline-primary rounded-pill me-2"><i class="bi bi-file-earmark-text"></i></a>
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-primary rounded-pill"><i class="bi bi-person-plus"></i></a>
+                                    </td>
+                                </tr>
+                                <!-- Ligne M20345 -->
+                                <tr>
+                                    <td class="fw-bold" style="color: var(--ms-accent);">M20345</td>
+                                    <td class="fw-bold text-dark">Déployer Microsoft Exchange Server 2019</td>
+                                    <td class="text-center text-muted">5</td>
+                                    <td class="text-muted small">19/02/2022</td>
+                                    <td class="text-muted small">23/02/2022</td>
+                                    <td class="fw-bold text-end">5000 MAD</td>
+                                    <td class="text-end">
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-outline-primary rounded-pill me-2"><i class="bi bi-file-earmark-text"></i></a>
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-primary rounded-pill"><i class="bi bi-person-plus"></i></a>
+                                    </td>
+                                </tr>
+                                <!-- Ligne OF365 -->
+                                <tr>
+                                    <td class="fw-bold" style="color: var(--ms-accent);">OF365</td>
+                                    <td class="fw-bold text-dark">Prise en Main Fonctionnalités Office 365</td>
+                                    <td class="text-center text-muted">3</td>
+                                    <td class="text-muted small">26/02/2022</td>
+                                    <td class="text-muted small">28/02/2022</td>
+                                    <td class="fw-bold text-end">2700 MAD</td>
+                                    <td class="text-end">
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-outline-primary rounded-pill me-2"><i class="bi bi-file-earmark-text"></i></a>
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-primary rounded-pill"><i class="bi bi-person-plus"></i></a>
+                                    </td>
+                                </tr>
+                                <!-- Ligne M20764 -->
+                                <tr>
+                                    <td class="fw-bold" style="color: var(--ms-accent);">M20764</td>
+                                    <td class="fw-bold text-dark">Administrer SQL Server 2019</td>
+                                    <td class="text-center text-muted">5</td>
+                                    <td class="text-muted small">05/03/2022</td>
+                                    <td class="text-muted small">09/03/2022</td>
+                                    <td class="fw-bold text-end">5000 MAD</td>
+                                    <td class="text-end">
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-outline-primary rounded-pill me-2"><i class="bi bi-file-earmark-text"></i></a>
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-primary rounded-pill"><i class="bi bi-person-plus"></i></a>
+                                    </td>
+                                </tr>
+                                <!-- Ligne 22341 -->
+                                <tr>
+                                    <td class="fw-bold" style="color: var(--ms-accent);">22341</td>
+                                    <td class="fw-bold text-dark">Solutions Exchange Server 2019</td>
+                                    <td class="text-center text-muted">5</td>
+                                    <td class="text-muted small">12/03/2022</td>
+                                    <td class="text-muted small">16/03/2022</td>
+                                    <td class="fw-bold text-end">5000 MAD</td>
+                                    <td class="text-end">
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-outline-primary rounded-pill me-2"><i class="bi bi-file-earmark-text"></i></a>
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-primary rounded-pill"><i class="bi bi-person-plus"></i></a>
+                                    </td>
+                                </tr>
+                                <!-- Ligne M20762 -->
+                                <tr>
+                                    <td class="fw-bold" style="color: var(--ms-accent);">M20762</td>
+                                    <td class="fw-bold text-dark">Développer BD Microsoft SQL 2019</td>
+                                    <td class="text-center text-muted">5</td>
+                                    <td class="text-muted small">19/03/2022</td>
+                                    <td class="text-muted small">23/03/2022</td>
+                                    <td class="fw-bold text-end">5000 MAD</td>
+                                    <td class="text-end">
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-outline-primary rounded-pill me-2"><i class="bi bi-file-earmark-text"></i></a>
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-primary rounded-pill"><i class="bi bi-person-plus"></i></a>
+                                    </td>
+                                </tr>
+                                <!-- Ligne 20346 -->
+                                <tr>
+                                    <td class="fw-bold" style="color: var(--ms-accent);">20346</td>
+                                    <td class="fw-bold text-dark">Office 365 : gestion des identités</td>
+                                    <td class="text-center text-muted">4</td>
+                                    <td class="text-muted small">26/03/2022</td>
+                                    <td class="text-muted small">29/03/2022</td>
+                                    <td class="fw-bold text-end">4000 MAD</td>
+                                    <td class="text-end">
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-outline-primary rounded-pill me-2"><i class="bi bi-file-earmark-text"></i></a>
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-sm btn-primary rounded-pill"><i class="bi bi-person-plus"></i></a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12 text-center reveal reveal-delay-2">
+                    <p class="mb-4 text-muted">Découvrez l'ensemble de notre offre de formation dans notre catalogue complet.</p>
+                    <a asp-controller="Formation" asp-action="Catalogue" class="hero-btn-primary px-5 py-3 d-inline-block text-decoration-none">
+                        Découvrir le Catalogue <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>

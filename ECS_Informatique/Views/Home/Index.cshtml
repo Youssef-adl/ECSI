@@ -1,8 +1,512 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+@{
+    ViewData["Title"] = "Excellence Informatique — Partenaire Microsoft Gold";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<main>
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [01] HERO CAROUSEL                          -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="hero-carousel-editorial">
+        <div class="carousel-editorial-inner">
+            <div class="carousel-editorial-item active">
+                <img src="~/assets/img/hero-carousel/img3.jpeg" alt="Transformation Digitale" class="carousel-bg">
+                <div class="carousel-editorial-content">
+                    <div class="ms-container">
+                        <div class="reveal">
+                            <span class="section-label text-white">Depuis 1988</span>
+                            <h1 class="display-3 fw-bold text-white mt-3" style="max-width: 16ch;">Votre Partenaire pour la Transformation Digitale.</h1>
+                            <div class="accent-rule bg-white mt-4"></div>
+                            <p class="mt-4 fs-5 text-white-50" style="max-width: 650px;">
+                                L'excellence technologique au service de l'ambition marocaine. Intégrateur premium des solutions Microsoft, Dell et Cisco.
+                            </p>
+                            <div class="mt-5 d-flex gap-3 flex-wrap">
+                                <a asp-controller="Home" asp-action="Index" asp-fragment="metiers" class="hero-btn-primary text-decoration-none">Découvrir nos métiers</a>
+                                <a asp-controller="Formation" asp-action="Index" class="hero-btn-outline text-white text-decoration-none">
+                                    <i class="bi bi-play-circle me-2"></i> Cliquez pour accéder à nos formations
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-editorial-item">
+                <img src="~/assets/img/hero-carousel/hero-carousel-2.jpg" alt="Cloud & Sécurité" class="carousel-bg">
+                <div class="carousel-editorial-content">
+                    <div class="ms-container">
+                        <div class="reveal">
+                            <span class="section-label text-white">Cloud & Sécurité</span>
+                            <h1 class="display-3 fw-bold text-white mt-3" style="max-width: 18ch;">Partenaire Microsoft Gold Cloud.</h1>
+                            <div class="accent-rule bg-white mt-4"></div>
+                            <p class="mt-4 fs-5 text-white-50" style="max-width: 650px;">
+                                Expert en déploiement Azure, Microsoft 365, et Cybersécurité pour les entreprises et administrations publiques.
+                            </p>
+                            <div class="mt-5">
+                                <a asp-controller="Home" asp-action="Index" asp-fragment="certifications" class="hero-btn-primary text-decoration-none">Nos Certifications</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-editorial-item">
+                <img src="~/assets/img/E-learning.jpg" alt="E-Learning" class="carousel-bg">
+                <div class="carousel-editorial-content">
+                    <div class="ms-container">
+                        <div class="reveal">
+                            <span class="section-label text-white">Formation</span>
+                            <h1 class="display-3 fw-bold text-white mt-3" style="max-width: 18ch;">Plateforme E-Learning.</h1>
+                            <div class="accent-rule bg-white mt-4"></div>
+                            <p class="mt-4 fs-5 text-white-50" style="max-width: 650px;">
+                                Accédez à notre centre de formation en ligne et développez vos compétences technologiques.
+                            </p>
+                            <div class="mt-5">
+                                <a asp-controller="Formation" asp-action="Index" class="hero-btn-primary text-decoration-none">
+                                    Cliquez pour accéder à nos formations <i class="bi bi-arrow-right ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-editorial-nav">
+            <button class="prev-editorial"><i class="bi bi-chevron-left"></i></button>
+            <button class="next-editorial"><i class="bi bi-chevron-right"></i></button>
+        </div>
+        <div class="carousel-editorial-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [02] NOS MÉTIERS                            -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="metiers" class="ms-section">
+        <div class="ms-container">
+            <div class="text-center mb-5 reveal">
+                <span class="section-label">Services</span>
+                <h2 class="display-6 fw-bold mt-3">Nos Métiers.</h2>
+                <div class="accent-rule mx-auto mt-4"></div>
+                <p class="text-muted mt-3 mx-auto" style="max-width: 600px;">Huit pôles d'excellence pour accompagner votre transformation numérique de bout en bout.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- 1. Services Développement -->
+                <div class="col-lg-3 col-md-6 reveal">
+                    <a asp-controller="Societe" asp-action="Service" class="metier-card text-decoration-none">
+                        <div class="metier-img"><img src="~/assets/img/Services-6.png" alt="Services Développement"></div>
+                        <div class="metier-body">
+                            <span class="metier-number">01</span>
+                            <h3>services Dévelopement</h3>
+                        </div>
+                    </a>
+                </div>
+                <!-- 2. Sécurité des SI -->
+                <div class="col-lg-3 col-md-6 reveal reveal-delay-1">
+                    <a asp-controller="Societe" asp-action="Service" class="metier-card text-decoration-none">
+                        <div class="metier-img"><img src="~/assets/img/Services-7.png" alt="Sécurité"></div>
+                        <div class="metier-body">
+                            <span class="metier-number">02</span>
+                            <h3>Sécurité des Systèmes d'Information</h3>
+                        </div>
+                    </a>
+                </div>
+                <!-- 3. Formation -->
+                <div class="col-lg-3 col-md-6 reveal reveal-delay-2">
+                    <a asp-controller="Societe" asp-action="Service" class="metier-card text-decoration-none">
+                        <div class="metier-img"><img src="~/assets/img/Services-8.png" alt="Formation"></div>
+                        <div class="metier-body">
+                            <span class="metier-number">03</span>
+                            <h3>Formation</h3>
+                        </div>
+                    </a>
+                </div>
+                <!-- 4. Infrastructure -->
+                <div class="col-lg-3 col-md-6 reveal reveal-delay-3">
+                    <a asp-controller="Societe" asp-action="Service" class="metier-card text-decoration-none">
+                        <div class="metier-img"><img src="~/assets/img/Services-9.png" alt="Infrastructure"></div>
+                        <div class="metier-body">
+                            <span class="metier-number">04</span>
+                            <h3>Infrastructure</h3>
+                        </div>
+                    </a>
+                </div>
+                <!-- 5. Business Intelligence -->
+                <div class="col-lg-3 col-md-6 reveal">
+                    <a asp-controller="Societe" asp-action="Service" class="metier-card text-decoration-none">
+                        <div class="metier-img"><img src="~/assets/img/Services-1012.png" alt="BI"></div>
+                        <div class="metier-body">
+                            <span class="metier-number">05</span>
+                            <h3>Business Intelligence</h3>
+                        </div>
+                    </a>
+                </div>
+                <!-- 6. Cloud -->
+                <div class="col-lg-3 col-md-6 reveal reveal-delay-1">
+                    <a asp-controller="Societe" asp-action="Service" class="metier-card text-decoration-none">
+                        <div class="metier-img"><img src="~/assets/img/Services-1013.png" alt="Cloud"></div>
+                        <div class="metier-body">
+                            <span class="metier-number">06</span>
+                            <h3>Cloud</h3>
+                        </div>
+                    </a>
+                </div>
+                <!-- 7. ERP Education -->
+                <div class="col-lg-3 col-md-6 reveal reveal-delay-2">
+                    <a asp-controller="Societe" asp-action="Service" class="metier-card text-decoration-none">
+                        <div class="metier-img"><img src="~/assets/img/Services-1031.png" alt="ERP Education"></div>
+                        <div class="metier-body">
+                            <span class="metier-number">07</span>
+                            <h3>ERP Education</h3>
+                        </div>
+                    </a>
+                </div>
+                <!-- 8. HP Service Provider -->
+                <div class="col-lg-3 col-md-6 reveal reveal-delay-3">
+                    <a asp-controller="Societe" asp-action="Service" class="metier-card text-decoration-none">
+                        <div class="metier-img"><img src="~/assets/img/Services-4092.png" alt="HP Service Provider"></div>
+                        <div class="metier-body">
+                            <span class="metier-number">08</span>
+                            <h3>ECS HP Service Provider</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [03] DOMAINES DE COMPÉTENCES                -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="competences" class="ms-section bg-light">
+        <div class="ms-container">
+            <div class="text-center mb-5 reveal">
+                <span class="section-label">Expertise</span>
+                <h2 class="display-6 fw-bold mt-3">Domaines de competences.</h2>
+                <div class="accent-rule mx-auto mt-4"></div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Migration Factory -->
+                <div class="col-lg-3 col-md-4 col-6 reveal">
+                    <a asp-controller="Societe" asp-action="Expertise" class="competence-card text-decoration-none">
+                        <img src="~/assets/img/Expertises-10.png" alt="Migration Factory">
+                        <div class="competence-overlay">
+                            <h4>Migration Factory</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Virtualisation -->
+                <div class="col-lg-3 col-md-4 col-6 reveal reveal-delay-1">
+                    <a asp-controller="Societe" asp-action="Expertise" class="competence-card text-decoration-none">
+                        <img src="~/assets/img/Expertises-11.png" alt="Virtualisation">
+                        <div class="competence-overlay">
+                            <h4>Virtualisation</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Sécurité -->
+                <div class="col-lg-3 col-md-4 col-6 reveal reveal-delay-2">
+                    <a asp-controller="Societe" asp-action="Expertise" class="competence-card text-decoration-none">
+                        <img src="~/assets/img/Expertises-12.png" alt="Sécurité">
+                        <div class="competence-overlay">
+                            <h4>Sécurité</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Datacenter -->
+                <div class="col-lg-3 col-md-4 col-6 reveal reveal-delay-3">
+                    <a asp-controller="Societe" asp-action="Expertise" class="competence-card text-decoration-none">
+                        <img src="~/assets/img/Expertises-1011.png" alt="Datacenter">
+                        <div class="competence-overlay">
+                            <h4>Datacenter</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Collaboration -->
+                <div class="col-lg-4 col-md-4 col-6 reveal">
+                    <a asp-controller="Societe" asp-action="Expertise" class="competence-card text-decoration-none">
+                        <img src="~/assets/img/Expertises-13.png" alt="Collaboration">
+                        <div class="competence-overlay">
+                            <h4>Collaboration & Communication</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Project Management -->
+                <div class="col-lg-4 col-md-4 col-6 reveal reveal-delay-1">
+                    <a asp-controller="Societe" asp-action="Expertise" class="competence-card text-decoration-none">
+                        <img src="~/assets/img/Expertises-14.png" alt="Project Management">
+                        <div class="competence-overlay">
+                            <h4>Project Management</h4>
+                        </div>
+                    </a>
+                </div>
+                <!-- Cloud -->
+                <div class="col-lg-4 col-md-4 col-6 reveal reveal-delay-2">
+                    <a asp-controller="Societe" asp-action="Expertise" class="competence-card text-decoration-none">
+                        <img src="~/assets/img/Expertises-15.png" alt="Cloud">
+                        <div class="competence-overlay">
+                            <h4>Cloud</h4>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [04] NOS CERTIFICATIONS                     -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="certifications" class="ms-section">
+        <div class="ms-container">
+            <div class="text-center mb-5 reveal">
+                <span class="section-label">Reconnaissance</span>
+                <h2 class="display-6 fw-bold mt-3">NOS CERTIFICATIONS.</h2>
+                <div class="accent-rule mx-auto mt-4"></div>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6 reveal">
+                    <div class="cert-card cert-silver">
+                        <div class="cert-badge-tag">SILVER</div>
+                        <h4>Silver Formation</h4>
+                        <p>Centre de formation certifié Microsoft Learning Partner.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+                    <div class="cert-card cert-gold">
+                        <div class="cert-badge-tag gold">GOLD</div>
+                        <h4>Gold Volume en Licence</h4>
+                        <p>Expertise dans la gestion des licences d'entreprise Microsoft.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+                    <div class="cert-card cert-silver">
+                        <div class="cert-badge-tag">SILVER</div>
+                        <h4>Silver Collaboration et Contenu</h4>
+                        <p>Solutions de collaboration SharePoint et Teams certifiées.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 reveal">
+                    <div class="cert-card cert-gold">
+                        <div class="cert-badge-tag gold">GOLD</div>
+                        <h4>Gold Plateforme de centre de donnée</h4>
+                        <p>Architecture datacenter de niveau enterprise avec haute disponibilité.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+                    <div class="cert-card cert-gold">
+                        <div class="cert-badge-tag gold">GOLD</div>
+                        <h4>Gold Productivité Cloud</h4>
+                        <p>Migration et déploiement Microsoft 365 à l'échelle nationale.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+                    <div class="cert-card cert-gold">
+                        <div class="cert-badge-tag gold">GOLD</div>
+                        <h4>Gold platforme Cloud</h4>
+                        <p>Expert Azure certifié pour les architectures cloud souveraines.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5 reveal">
+                <a asp-controller="Societe" asp-action="Partenaires" class="btn-structural text-decoration-none">
+                    <i class="bi bi-award me-2"></i> liste des certifications
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [05] NOS RÉFÉRENCES                         -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="references" class="ms-section bg-light">
+        <div class="ms-container">
+            <div class="text-center mb-5 reveal">
+                <span class="section-label">Confiance</span>
+                <h2 class="display-6 fw-bold mt-3">NOS References.</h2>
+                <div class="accent-rule mx-auto mt-4"></div>
+            </div>
+
+            <div class="marquee-editorial reveal">
+                <div class="marquee-track">
+                    <img src="~/assets/img/references-1041.png" alt="Référence">
+                    <img src="~/assets/img/references-1042.png" alt="Référence">
+                    <img src="~/assets/img/references-1043.png" alt="Référence">
+                    <img src="~/assets/img/references-1044.png" alt="Référence">
+                    <img src="~/assets/img/references-1077.png" alt="Référence">
+                    <img src="~/assets/img/References/bank_almaghreb.png" alt="Bank Al-Maghrib">
+                    <img src="~/assets/img/References/minister_finance.jpg" alt="Ministère des Finances">
+                    <img src="~/assets/img/References/ministere_sante.png" alt="Ministère de la Santé">
+                    <img src="~/assets/img/References/tanger_med.png" alt="Tanger Med">
+                    <img src="~/assets/img/References/ancfcc.png" alt="ANCFCC">
+                    <img src="~/assets/img/References/onp.jpg" alt="ONP">
+                    <img src="~/assets/img/References/uic.png" alt="UIC">
+                    <img src="~/assets/img/References/Akwagroup.jpg" alt="Akwa Group">
+                    <!-- Duplicate for infinite scroll -->
+                    <img src="~/assets/img/references-1041.png" alt="Référence">
+                    <img src="~/assets/img/references-1042.png" alt="Référence">
+                    <img src="~/assets/img/references-1043.png" alt="Référence">
+                    <img src="~/assets/img/references-1044.png" alt="Référence">
+                    <img src="~/assets/img/references-1077.png" alt="Référence">
+                    <img src="~/assets/img/References/bank_almaghreb.png" alt="Bank Al-Maghrib">
+                    <img src="~/assets/img/References/minister_finance.jpg" alt="Ministère des Finances">
+                    <img src="~/assets/img/References/ministere_sante.png" alt="Ministère de la Santé">
+                    <img src="~/assets/img/References/tanger_med.png" alt="Tanger Med">
+                    <img src="~/assets/img/References/ancfcc.png" alt="ANCFCC">
+                    <img src="~/assets/img/References/onp.jpg" alt="ONP">
+                    <img src="~/assets/img/References/uic.png" alt="UIC">
+                    <img src="~/assets/img/References/Akwagroup.jpg" alt="Akwa Group">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [06] NOS PARTENAIRES                        -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="partenaires" class="ms-section">
+        <div class="ms-container">
+            <div class="text-center mb-5 reveal">
+                <span class="section-label">Écosystème</span>
+                <h2 class="display-6 fw-bold mt-3">NOS Partenaires.</h2>
+                <div class="accent-rule mx-auto mt-4"></div>
+            </div>
+
+            <div class="row g-4 justify-content-center align-items-center reveal">
+                <div class="col-lg-2 col-md-3 col-4">
+                    <div class="partner-logo-box"><img src="~/assets/img/partenaires/Microsoft.png" alt="Microsoft"></div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <div class="partner-logo-box"><img src="~/assets/img/partenaires/Dell.png" alt="Dell"></div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <div class="partner-logo-box"><img src="~/assets/img/partenaires/Cisco.jpg" alt="Cisco"></div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <div class="partner-logo-box"><img src="~/assets/img/partenaires/hp.png" alt="HP"></div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <div class="partner-logo-box"><img src="~/assets/img/partenaires/Kaspersky.png" alt="Kaspersky"></div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <div class="partner-logo-box"><img src="~/assets/img/partenaires/Fortinet.png" alt="Fortinet"></div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <div class="partner-logo-box"><img src="~/assets/img/partenaires/Veeam.png" alt="Veeam"></div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <div class="partner-logo-box"><img src="~/assets/img/partenaires/vmware.png" alt="VMware"></div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <div class="partner-logo-box"><img src="~/assets/img/partenaires/lenovo.png" alt="Lenovo"></div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <div class="partner-logo-box"><img src="~/assets/img/partenaires/symantec.png" alt="Symantec"></div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <div class="partner-logo-box"><img src="~/assets/img/partenaires/hornetsecurity.png" alt="Hornetsecurity"></div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <div class="partner-logo-box"><img src="~/assets/img/partenaires/E-charlemagne.png" alt="E-Charlemagne"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [07] CONTACT                                -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="contact" class="ms-section-alt border-top-fine">
+        <div class="ms-container">
+            <div class="row g-5">
+                <!-- FORM COLUMN -->
+                <div class="col-lg-7 reveal">
+                    <div class="eyebrow mb-2">Contact</div>
+                    <h2 class="display-6 fw-bold mb-4">Nous Serons Ravis De Vous Lire</h2>
+                    
+                    <div class="contact-form-card p-0 bg-transparent border-0 shadow-none">
+                        <form asp-controller="Accueil" asp-action="Index" id="contactForm" method="post">
+                            @Html.AntiForgeryToken()
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <input type="text" name="Nom_complet" class="form-control-editorial bg-white" placeholder="Nom complet" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" name="Email" class="form-control-editorial bg-white" placeholder="E-mail" required>
+                                </div>
+                                <div class="col-12">
+                                    <input type="text" name="Objet" class="form-control-editorial bg-white" placeholder="Sujet" required>
+                                </div>
+                                <div class="col-12">
+                                    <textarea name="Message" class="form-control-editorial bg-white" rows="6" placeholder="Message" required></textarea>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <div class="error-message2 alert alert-danger mb-3" style="display:none;"></div>
+                                    <div class="sent-message2 alert alert-success mb-3" style="display:none;"></div>
+                                    <button id="btn-save" type="submit" class="hero-btn-primary py-3 px-5 border-0">Envoyer</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- INFO COLUMN -->
+                <div class="col-lg-5 reveal reveal-delay-1">
+                    <div class="contact-info-panel bg-white p-5 rounded border border-light h-100 shadow-sm">
+                        <h4 class="h5 fw-bold mb-4 text-dark">SIEGE ECS INFORMATIQUE</h4>
+                        
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="icon-box-small bg-light text-primary me-3 flex-shrink-0 rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                <i class="bi bi-geo-alt fs-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-muted mb-0" style="line-height: 1.6;">Imm. Al Watanya, 12ème Étage,<br>Bureau 1205. Bd. Mohamed V - Rabat.</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="icon-box-small bg-light text-primary me-3 flex-shrink-0 rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                <i class="bi bi-envelope fs-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-muted mb-0" style="line-height: 1.6;"><a href="mailto:contact@ecsi.ma" class="text-decoration-none text-muted">contact@ecsi.ma</a></p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start">
+                            <div class="icon-box-small bg-light text-primary me-3 flex-shrink-0 rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                <i class="bi bi-telephone fs-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-muted mb-0" style="line-height: 1.6;">05 37 70 85 86<br>05 37 70 86 16</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GOOGLE MAP -->
+            <div class="row mt-5 pt-4 reveal reveal-delay-2">
+                <div class="col-12">
+                    <div class="map-container rounded overflow-hidden shadow-sm" style="height: 400px; border: 1px solid var(--ms-gray-200);">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=ecs%20informatique%20Rabat&t=&z=17&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>

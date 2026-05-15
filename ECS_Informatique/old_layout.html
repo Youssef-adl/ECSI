@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - ECS_Informatique</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/ECS_Informatique.styles.css" asp-append-version="true" />
+</head>
+
+<style>
+    /* Navbar Hover Animation */
+    .nav-link-custom {
+        padding: 0.5rem 1rem;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .nav-hover {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        width: 0;
+        height: 2px;
+        background: linear-gradient(90deg, #0d6efd, #0dcaf0);
+        transition: all 0.3s ease;
+        transform: translateX(-50%);
+    }
+    
+    .nav-link-custom:hover .nav-hover {
+        width: 80%;
+    }
+    
+    .nav-link-custom:hover {
+        color: #0d6efd !important;
+        transform: translateY(-2px);
+    }
+    
+    /* Active Link Style */
+    .nav-link.active {
+        color: #0d6efd !important;
+        font-weight: 500;
+    }
+    
+    .nav-link.active .nav-hover {
+        width: 80%;
+    }
+    
+    /* Logout Button Animation */
+    .logout-btn {
+        transition: all 0.3s ease;
+        border-radius: 20px;
+    }
+    
+    .logout-btn:hover {
+        background-color: #dc3545;
+        color: white !important;
+        transform: scale(1.05);
+    }
+    
+    /* Mobile Responsiveness */
+    @@media (max-width: 992px) {
+        .navbar-collapse {
+            padding: 1rem 0;
+            background-color: white;
+            border-radius: 0 0 10px 10px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+        
+        .nav-item {
+            margin: 0.5rem 0;
+        }
+        
+        .nav-link-custom {
+            padding: 0.75rem 1rem;
+        }
+        
+        .logout-btn {
+            margin-top: 1rem;
+            display: inline-block;
+            width: auto;
+        }
+    }
+    
+    /* Smooth transitions */
+    .navbar {
+        transition: all 0.3s ease;
+    }
+</style>
+<body>
+   <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom box-shadow mb-3">
+        <div class="container-fluid">
+            <!-- Brand/Logo -->
+            <img src="~/assets/img/logo1.png" width="auto" height="40px" />
+            
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" 
+                    aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Navbar Content -->
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <!-- Centered Navigation Items -->
+                <ul class="navbar-nav mx-auto text-center">
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-dark position-relative nav-link-custom" 
+                           asp-area="" asp-controller="Admin" asp-action="ListePerso">
+                           Les personnelles
+                           <span class="nav-hover"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-dark position-relative nav-link-custom" 
+                           asp-area="" asp-controller="Admin" asp-action="ListeOffers">
+                           Les offers
+                           <span class="nav-hover"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-dark position-relative nav-link-custom" 
+                           asp-area="" asp-controller="Admin" asp-action="ListeContact">
+                           Les Messages de contact
+                           <span class="nav-hover"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-dark position-relative nav-link-custom" 
+                           asp-area="" asp-controller="Admin" asp-action="ListeDemandesOffers">
+                           Demandes d'offers
+                           <span class="nav-hover"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link text-dark position-relative nav-link-custom" 
+                           asp-area="" asp-controller="Admin" asp-action="ListeDemandesLibre">
+                           Demandes spontanée
+                           <span class="nav-hover"></span>
+                        </a>
+                    </li>
+                </ul>
+                
+                <!-- Logout Button -->
+                <ul class="navbar-nav ms-auto text-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-dark btn btn-outline-danger px-3 py-1 logout-btn" 
+                           asp-area="" asp-action="Logout" asp-controller="Auth">
+                           Déconnexion
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - ECS_Informatique - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

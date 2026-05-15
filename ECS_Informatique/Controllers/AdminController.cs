@@ -350,5 +350,42 @@ namespace ECS_Informatique.Controllers
             return PartialView("ViewMessage", contact); // Changed to match your view name
         }
 
+        public IActionResult ListeNoire(string anneeFilter, string typeAttaqueFilter)
+        {
+            ViewBag.AnneeFilter = anneeFilter;
+            ViewBag.TypeAttaqueFilter = typeAttaqueFilter;
+
+            // Get all distinct attack types for the dropdown
+            ViewBag.AllAttackTypes = _context.ListesNoire
+                .Select(x => x.TypeAttaque)
+                .Distinct()
+                .ToList();
+
+            ViewBag.AllYears = _context.ListesNoire
+    .Select(x => x.DateBan.Year)
+    .Distinct()
+    .OrderByDescending(x => x)
+    .ToList();
+
+            var query = _context.ListesNoire.AsQueryable();
+
+            // Apply filters if they exist
+            if (!string.IsNullOrEmpty(anneeFilter))
+            {
+                query = query.Where(x => x.DateBan.Year.ToString() == anneeFilter);
+            }
+
+            if (!string.IsNullOrEmpty(typeAttaqueFilter))
+            {
+                query = query.Where(x => x.TypeAttaque == typeAttaqueFilter);
+            }
+
+            var model = query
+    .OrderByDescending(x => x.DateBan)
+    .ToList();
+
+            return View(model);
+        }
+
     }
 }

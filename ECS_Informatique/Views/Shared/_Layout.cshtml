@@ -1,175 +1,194 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - ECS_Informatique</title>
+    <title>@ViewData["Title"] - ECS Informatique</title>
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/editorial.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/ECS_Informatique.styles.css" asp-append-version="true" />
+    @RenderSection("Styles", required: false)
 </head>
 
-<style>
-    /* Navbar Hover Animation */
-    .nav-link-custom {
-        padding: 0.5rem 1rem;
-        transition: all 0.3s ease;
-        position: relative;
-        overflow: hidden;
-    }
-    
-    .nav-hover {
-        position: absolute;
-        bottom: 0;
-        left: 50%;
-        width: 0;
-        height: 2px;
-        background: linear-gradient(90deg, #0d6efd, #0dcaf0);
-        transition: all 0.3s ease;
-        transform: translateX(-50%);
-    }
-    
-    .nav-link-custom:hover .nav-hover {
-        width: 80%;
-    }
-    
-    .nav-link-custom:hover {
-        color: #0d6efd !important;
-        transform: translateY(-2px);
-    }
-    
-    /* Active Link Style */
-    .nav-link.active {
-        color: #0d6efd !important;
-        font-weight: 500;
-    }
-    
-    .nav-link.active .nav-hover {
-        width: 80%;
-    }
-    
-    /* Logout Button Animation */
-    .logout-btn {
-        transition: all 0.3s ease;
-        border-radius: 20px;
-    }
-    
-    .logout-btn:hover {
-        background-color: #dc3545;
-        color: white !important;
-        transform: scale(1.05);
-    }
-    
-    /* Mobile Responsiveness */
-    @@media (max-width: 992px) {
-        .navbar-collapse {
-            padding: 1rem 0;
-            background-color: white;
-            border-radius: 0 0 10px 10px;
-            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
-        }
-        
-        .nav-item {
-            margin: 0.5rem 0;
-        }
-        
-        .nav-link-custom {
-            padding: 0.75rem 1rem;
-        }
-        
-        .logout-btn {
-            margin-top: 1rem;
-            display: inline-block;
-            width: auto;
-        }
-    }
-    
-    /* Smooth transitions */
-    .navbar {
-        transition: all 0.3s ease;
-    }
-</style>
 <body>
-   <header>
-    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom box-shadow mb-3">
-        <div class="container-fluid">
-            <!-- Brand/Logo -->
-            <img src="~/assets/img/logo1.png" width="auto" height="40px" />
-            
-            <!-- Mobile Toggle Button -->
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" 
-                    aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            
-            <!-- Navbar Content -->
-            <div class="collapse navbar-collapse" id="navbarContent">
-                <!-- Centered Navigation Items -->
-                <ul class="navbar-nav mx-auto text-center">
-                    <li class="nav-item mx-2">
-                        <a class="nav-link text-dark position-relative nav-link-custom" 
-                           asp-area="" asp-controller="Admin" asp-action="ListePerso">
-                           Les personnelles
-                           <span class="nav-hover"></span>
-                        </a>
-                    </li>
-                    <li class="nav-item mx-2">
-                        <a class="nav-link text-dark position-relative nav-link-custom" 
-                           asp-area="" asp-controller="Admin" asp-action="ListeOffers">
-                           Les offers
-                           <span class="nav-hover"></span>
-                        </a>
-                    </li>
-                    <li class="nav-item mx-2">
-                        <a class="nav-link text-dark position-relative nav-link-custom" 
-                           asp-area="" asp-controller="Admin" asp-action="ListeContact">
-                           Les Messages de contact
-                           <span class="nav-hover"></span>
-                        </a>
-                    </li>
-                    <li class="nav-item mx-2">
-                        <a class="nav-link text-dark position-relative nav-link-custom" 
-                           asp-area="" asp-controller="Admin" asp-action="ListeDemandesOffers">
-                           Demandes d'offers
-                           <span class="nav-hover"></span>
-                        </a>
-                    </li>
-                    <li class="nav-item mx-2">
-                        <a class="nav-link text-dark position-relative nav-link-custom" 
-                           asp-area="" asp-controller="Admin" asp-action="ListeDemandesLibre">
-                           Demandes spontanée
-                           <span class="nav-hover"></span>
-                        </a>
-                    </li>
-                </ul>
+    <header class="site-header">
+        <div class="editorial-container">
+            <nav class="navbar navbar-expand-lg py-0">
+                <div class="container-fluid px-0">
+                    <!-- Brand/Logo -->
+                    <a class="navbar-brand py-0" asp-area="" asp-controller="Home" asp-action="Index">
+                        <div class="logo-signature">
+                            <img src="~/assets/img/logoecs.png" alt="ECS Informatique" class="header-logo">
+                        </div>
+                    </a>
+                    
+                    <!-- Mobile Toggle Button -->
+                    <button class="hamburger-btn border-0 d-lg-none" type="button" aria-label="Toggle Navigation">
+                        <div class="hamburger-icon"></div>
+                    </button>
+                    
+                    <!-- Navbar Content -->
+                    <div class="collapse navbar-collapse" id="navbarContent">
+                        <ul class="navbar-nav mx-auto align-items-center">
+                            <li class="nav-item dropdown-editorial">
+                                <a class="nav-link px-4" href="#">Société <i class="bi bi-chevron-down ms-1" style="font-size: 0.6rem;"></i></a>
+                                <div class="dropdown-menu-editorial">
+                                    <a class="dropdown-item-editorial" asp-controller="Societe" asp-action="Index">À Propos</a>
+                                    <a class="dropdown-item-editorial" asp-controller="Societe" asp-action="MotDirecteur">Mot du Directeur</a>
+                                    <a class="dropdown-item-editorial" asp-controller="Societe" asp-action="Demarche">Notre Démarche</a>
+                                    <a class="dropdown-item-editorial" asp-controller="Societe" asp-action="Partenaires">Nos Partenaires</a>
+                                    <a class="dropdown-item-editorial" asp-controller="Societe" asp-action="References">Nos Références</a>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link px-4" asp-controller="Societe" asp-action="Expertise">Expertise</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link px-4" asp-controller="Societe" asp-action="Service">Service</a>
+                            </li>
+                            <li class="nav-item dropdown-editorial">
+                                <a class="nav-link px-4" href="#">Formation <i class="bi bi-chevron-down ms-1" style="font-size: 0.6rem;"></i></a>
+                                <div class="dropdown-menu-editorial">
+                                    <a class="dropdown-item-editorial text-uppercase" asp-controller="Formation" asp-action="Index" asp-fragment="centre">Centre de Formation</a>
+                                    <a class="dropdown-item-editorial text-uppercase" asp-controller="Formation" asp-action="Index" asp-fragment="planning">Planning</a>
+                                    <a class="dropdown-item-editorial text-uppercase" asp-controller="Formation" asp-action="Catalogue">Catalogue</a>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link px-4" asp-controller="Societe" asp-action="Actualite">Actualités</a>
+                            </li>
+                            <li class="nav-item dropdown-editorial">
+                                <a class="nav-link px-4" href="#">Carrière <i class="bi bi-chevron-down ms-1" style="font-size: 0.6rem;"></i></a>
+                                <div class="dropdown-menu-editorial">
+                                    <a class="dropdown-item-editorial" asp-controller="Accueil" asp-action="Carriere">Nos Offres</a>
+                                    <a class="dropdown-item-editorial" asp-controller="Accueil" asp-action="DemandeLibre">Candidature Spontanée</a>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link px-4" asp-controller="Home" asp-action="Index" asp-fragment="contact">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Premium Mobile Menu Overlay -->
+    <div class="site-menu-overlay">
+        <button class="close-menu" aria-label="Close Menu">×</button>
+        <div class="mobile-nav-container">
+            <nav class="mobile-nav">
+                <div class="mobile-nav-group mb-4">
+                    <span class="section-label small mb-2 d-block">Société</span>
+                    <a asp-controller="Societe" asp-action="Index" class="reveal">À Propos</a>
+                    <a asp-controller="Societe" asp-action="MotDirecteur" class="reveal">Mot du Directeur</a>
+                    <a asp-controller="Societe" asp-action="Demarche" class="reveal">Notre Démarche</a>
+                    <a asp-controller="Societe" asp-action="Partenaires" class="reveal">Nos Partenaires</a>
+                    <a asp-controller="Societe" asp-action="References" class="reveal">Nos Références</a>
+                </div>
                 
-                <!-- Logout Button -->
-                <ul class="navbar-nav ms-auto text-center">
-                    <li class="nav-item">
-                        <a class="nav-link text-dark btn btn-outline-danger px-3 py-1 logout-btn" 
-                           asp-area="" asp-action="Logout" asp-controller="Auth">
-                           Déconnexion
-                        </a>
-                    </li>
-                </ul>
+                <div class="mobile-nav-group mb-4">
+                    <span class="section-label small mb-2 d-block">Expertise</span>
+                    <a asp-controller="Societe" asp-action="Expertise" class="reveal">Nos Métiers</a>
+                </div>
+
+                <div class="mobile-nav-group mb-4">
+                    <span class="section-label small mb-2 d-block">Service</span>
+                    <a asp-controller="Societe" asp-action="Service" class="reveal">Domaines de Compétences</a>
+                </div>
+
+                <div class="mobile-nav-group mb-4">
+                    <span class="section-label small mb-2 d-block">Formation</span>
+                    <a asp-controller="Formation" asp-action="Index" asp-fragment="centre" class="reveal">Centre de Formation</a>
+                    <a asp-controller="Formation" asp-action="Index" asp-fragment="planning" class="reveal">Planning</a>
+                    <a asp-controller="Formation" asp-action="Catalogue" class="reveal">Catalogue</a>
+                </div>
+                
+                <div class="mobile-nav-group mb-4">
+                    <span class="section-label small mb-2 d-block">Actualités</span>
+                    <a asp-controller="Societe" asp-action="Actualite" class="reveal">Insights & Veille</a>
+                </div>
+
+                <div class="mobile-nav-group mb-4">
+                    <span class="section-label small mb-2 d-block">Carrière</span>
+                    <a asp-controller="Accueil" asp-action="Carriere" class="reveal">Nos Offres</a>
+                    <a asp-controller="Accueil" asp-action="DemandeLibre" class="reveal">Candidature</a>
+                </div>
+
+                <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn-structural mt-4 reveal">Contact</a>
+            </nav>
+            <div class="mobile-footer mt-5 pt-5 border-top-fine">
+                <p class="small text-muted">Excellence Informatique © 2026</p>
+                <p class="small text-muted">Partenaire Microsoft Maroc</p>
             </div>
         </div>
-    </nav>
-</header>
-    <div class="container">
-        <main role="main" class="pb-3">
-            @RenderBody()
-        </main>
     </div>
 
-    <footer class="border-top footer text-muted">
-        <div class="container">
-            &copy; 2025 - ECS_Informatique - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer class="editorial-section py-5 bg-white border-top-fine">
+        <div class="editorial-container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <img src="~/assets/img/logoecs.png" height="80" alt="ECS Informatique Logo" class="mb-4" />
+                    <p class="text-muted small mb-4">L'excellence technologique au service de l'ambition marocaine depuis 1988. Intégrateur premium des solutions Microsoft.</p>
+                    <div class="social-links d-flex gap-3">
+                        <a href="#" class="text-muted"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-muted"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="text-muted"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h4 class="h6 fw-bold mb-4">Société</h4>
+                    <ul class="list-unstyled small text-muted">
+                        <li class="mb-2"><a asp-controller="Societe" asp-action="Index" class="text-reset text-decoration-none">À Propos</a></li>
+                        <li class="mb-2"><a asp-controller="Societe" asp-action="MotDirecteur" class="text-reset text-decoration-none">Mot du Directeur</a></li>
+                        <li class="mb-2"><a asp-controller="Societe" asp-action="Demarche" class="text-reset text-decoration-none">Notre Démarche</a></li>
+                        <li class="mb-2"><a asp-controller="Societe" asp-action="Partenaires" class="text-reset text-decoration-none">Nos Partenaires</a></li>
+                        <li class="mb-2"><a asp-controller="Societe" asp-action="References" class="text-reset text-decoration-none">Nos Références</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h4 class="h6 fw-bold mb-4">Liens Utiles</h4>
+                    <ul class="list-unstyled small text-muted">
+                        <li class="mb-2"><a asp-controller="Societe" asp-action="Expertise" class="text-reset text-decoration-none">Expertise</a></li>
+                        <li class="mb-2"><a asp-controller="Societe" asp-action="Service" class="text-reset text-decoration-none">Service</a></li>
+                        <li class="mb-2"><a asp-controller="Societe" asp-action="Actualite" class="text-reset text-decoration-none">Actualités</a></li>
+                        <li class="mb-2"><a asp-controller="Accueil" asp-action="Carriere" class="text-reset text-decoration-none">Carrière</a></li>
+                        <li class="mb-2"><a href="#" class="text-reset text-decoration-none">Plan de site</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h4 class="h6 fw-bold mb-4">Newsletter</h4>
+                    <p class="small text-muted mb-3">Recevez nos newsletters</p>
+                    <form id="newsForm" action="/Accueil/AddNews" method="post" class="d-flex gap-2">
+                        @Html.AntiForgeryToken()
+                        <input type="email" name="Email" class="form-control-editorial py-2" placeholder="votre@email.com" required>
+                        <button type="submit" id="btn-news" class="btn-structural py-2">Ok</button>
+                    </form>
+                    <div class="sent-message3 mt-2 small text-success d-none"></div>
+                    <div class="error-message3 mt-2 small text-danger d-none"></div>
+                </div>
+            </div>
+            <div class="mt-5 pt-4 border-top-fine d-flex justify-content-between align-items-center flex-wrap gap-3">
+                <p class="text-muted small mb-0">© ECS Informatique 1988 - 2026</p>
+                <div class="d-flex gap-4">
+                    <a href="#" class="text-decoration-none text-muted small">Confidentialité</a>
+                    <a href="#" class="text-decoration-none text-muted small">Mentions Légales</a>
+                </div>
+            </div>
         </div>
     </footer>
+
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="~/js/editorial.js" asp-append-version="true"></script>
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>

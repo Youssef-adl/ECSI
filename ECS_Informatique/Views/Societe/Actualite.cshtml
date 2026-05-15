@@ -1,0 +1,198 @@
+@{
+    ViewData["Title"] = "Actualités — ECSI";
+}
+
+<main class="page-transition">
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [01] HERO ACTUALITÉS                        -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="hero-editorial d-flex align-items-center" style="min-height: 45vh; background: var(--ms-gray-50);">
+        <div class="ms-container position-relative z-index-1">
+            <div class="row">
+                <div class="col-lg-8 reveal">
+                    <span class="hero-eyebrow mb-3 d-inline-block">Newsroom</span>
+                    <h1 class="display-3 fw-bold mb-4 text-dark letter-spacing-tight">Actualités & Veille Technologique</h1>
+                    <p class="hero-lead text-muted pe-lg-5">
+                        Suivez les moments forts d'ECS Informatique : événements, certifications, nouveaux plannings et innovations au service de votre transformation numérique.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [02] NEWS FEED                              -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="ms-section">
+        <div class="ms-container">
+            <div class="row g-5">
+                <!-- Main News Feed -->
+                <div class="col-lg-12">
+                    <div class="news-grid row g-4">
+                        
+                        <!-- Webinar Azure -->
+                        <div class="col-md-6 reveal">
+                            <article class="ms-card h-100 overflow-hidden border-fine hover-lift">
+                                <div class="card-img-container" style="height: 280px;">
+                                    <img src="~/assets/img/Actualites-5090.png" class="w-100 h-100 object-fit-cover" alt="Webinar Azure" />
+                                </div>
+                                <div class="p-4 p-xl-5">
+                                    <span class="text-primary small fw-bold text-uppercase mb-2 d-block">Webinaire</span>
+                                    <h3 class="h4 fw-bold mb-3">Webinar Azure Microsoft</h3>
+                                    <p class="text-muted small mb-4">
+                                        Découvrez la manière de planifier et mettre en œuvre des scénarios de migration, de sauvegarde et de reprise d’activité sur Azure Microsoft.
+                                    </p>
+                                    <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn-link-editorial">Lire la suite <i class="bi bi-arrow-right ms-1"></i></a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Catalogue 2022 -->
+                        <div class="col-md-6 reveal reveal-delay-1">
+                            <article class="ms-card h-100 overflow-hidden border-fine hover-lift">
+                                <div class="card-img-container" style="height: 280px;">
+                                    <img src="~/assets/img/Actualites-1058.png" class="w-100 h-100 object-fit-cover" alt="Catalogue Formation" />
+                                </div>
+                                <div class="p-4 p-xl-5">
+                                    <span class="text-success small fw-bold text-uppercase mb-2 d-block">Formation</span>
+                                    <h3 class="h4 fw-bold mb-3">Catalogue de formation 2022</h3>
+                                    <p class="text-muted small mb-4">
+                                        Les formations dispensées par ECS Informatique obéissent aux normes Microsoft et reprennent la pédagogie officielle.
+                                    </p>
+                                    <a asp-controller="Formation" asp-action="Catalogue" class="btn-link-editorial">Consulter <i class="bi bi-arrow-right ms-1"></i></a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Planning 2022 -->
+                        <div class="col-md-4 reveal">
+                            <article class="ms-card h-100 border-fine overflow-hidden hover-lift">
+                                <div class="ratio ratio-16x9">
+                                    <img src="~/assets/img/Actualites-1057.png" class="object-fit-cover" alt="Planning 2022" />
+                                </div>
+                                <div class="p-4">
+                                    <span class="text-muted small mb-2 d-block">2022</span>
+                                    <h3 class="h5 fw-bold mb-2">Planning d'été 2022</h3>
+                                    <p class="text-muted small mb-0">Formations sur les nouvelles technologies Microsoft.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- SQL Server 2016 -->
+                        <div class="col-md-4 reveal reveal-delay-1">
+                            <article class="ms-card h-100 border-fine overflow-hidden hover-lift">
+                                <div class="ratio ratio-16x9">
+                                    <img src="~/assets/img/Actualites-1060.png" class="object-fit-cover" alt="SQL Server" />
+                                </div>
+                                <div class="p-4">
+                                    <span class="text-primary small mb-2 d-block">Certification</span>
+                                    <h3 class="h5 fw-bold mb-2">SQL Server 2016</h3>
+                                    <p class="text-muted small mb-0">Nouvelle certification obtenue par notre équipe technique.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Azure Certification -->
+                        <div class="col-md-4 reveal reveal-delay-2">
+                            <article class="ms-card h-100 border-fine overflow-hidden hover-lift">
+                                <div class="ratio ratio-16x9">
+                                    <img src="~/assets/img/Actualites-1059.png" class="object-fit-cover" alt="Azure Cert" />
+                                </div>
+                                <div class="p-4">
+                                    <span class="text-primary small mb-2 d-block">Certification</span>
+                                    <h3 class="h5 fw-bold mb-2">Azure AZURE212x</h3>
+                                    <p class="text-muted small mb-0">Expertise confirmée en migration de workloads vers le Cloud.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- ISO 9001 -->
+                        <div class="col-lg-12 mt-5 reveal">
+                            <div class="ms-card border-fine overflow-hidden bg-light">
+                                <div class="row g-0 align-items-center">
+                                    <div class="col-md-3">
+                                        <img src="~/assets/img/Actualites-1075.png" class="w-100" alt="ISO 9001" />
+                                    </div>
+                                    <div class="col-md-9 p-5">
+                                        <span class="section-label mb-2 d-block">Qualité & Processus</span>
+                                        <h3 class="h4 fw-bold mb-2">Passage à la norme ISO 9001:2015</h3>
+                                        <p class="text-muted mb-0">ECS Informatique renforce ses processus qualité pour mieux vous accompagner dans vos projets critiques.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Matinée Culturelle -->
+                        <div class="col-lg-12 mt-4 reveal">
+                            <div class="ms-card border-fine overflow-hidden">
+                                <div class="row g-0">
+                                    <div class="col-lg-4 p-0">
+                                        <img src="~/assets/img/Actualites-1084.png" class="w-100 h-100 object-fit-cover" alt="Matinée Culturelle" style="min-height: 300px;" />
+                                    </div>
+                                    <div class="col-lg-8 p-5">
+                                        <span class="text-warning small fw-bold text-uppercase mb-3 d-block">Événement</span>
+                                        <h3 class="h3 fw-bold mb-4">Matinée culturelle « Assabahiyates »</h3>
+                                        <h4 class="h5 fw-bold mb-4 text-primary">"Ciné-musique-chant et poésie expérience de deux phares"</h4>
+                                        <p class="text-muted mb-4">
+                                            Présence exceptionnelle de la DIVA <strong>Karima SKALLI</strong> et de l'artiste <strong>Lahcen ZINOUN</strong>. Matinée animée par Driss El Korri au 54, Av Mehdi BenBarka.
+                                        </p>
+                                        <a asp-controller="Home" asp-action="Index" asp-fragment="contact" class="btn btn-outline-dark rounded-pill px-4 py-2 small text-uppercase fw-bold letter-spacing-tight">Détails de l'événement</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cisco Seminar -->
+                        <div class="col-md-6 mt-4 reveal">
+                            <article class="ms-card h-100 border-fine overflow-hidden hover-lift">
+                                <div class="ratio ratio-21x9">
+                                    <img src="~/assets/img/Actualites-2090.png" class="object-fit-cover" alt="Cisco Seminar" />
+                                </div>
+                                <div class="p-4">
+                                    <h3 class="h5 fw-bold mb-2">Séminaire Cisco / ECS</h3>
+                                    <p class="text-muted small mb-0">Infrastructure réseau et solutions de connectivité avancées.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Planning 2017 -->
+                        <div class="col-md-6 mt-4 reveal reveal-delay-1">
+                            <article class="ms-card h-100 border-fine overflow-hidden hover-lift">
+                                <div class="ratio ratio-21x9">
+                                    <img src="~/assets/img/Actualites-1073.png" class="object-fit-cover" alt="Planning 2017" />
+                                </div>
+                                <div class="p-4">
+                                    <h3 class="h5 fw-bold mb-2">Planning S2 2017</h3>
+                                    <p class="text-muted small mb-0">Nouvelle version du planning de formation technologies Microsoft.</p>
+                                </div>
+                            </article>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- [03] NEWSLETTER CALLOUT                     -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="newsletter-section-premium">
+        <div class="ms-container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 reveal">
+                    <h2 class="fw-bold">Restez informé</h2>
+                    <p class="mb-0">Inscrivez-vous à notre newsletter pour recevoir nos dernières actualités technologiques et innovations.</p>
+                </div>
+                <div class="col-lg-5 offset-lg-1 reveal reveal-delay-1">
+                    <div class="newsletter-form-container">
+                        <form action="#" class="newsletter-form-premium">
+                            <input type="email" placeholder="Votre adresse e-mail" class="form-control" required>
+                            <button type="submit" class="btn-premium">S'abonner</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>

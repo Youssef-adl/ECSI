@@ -1,6 +1,7 @@
 ﻿@model ECS_Informatique.ViewModel.Login
 @{
     Layout = null;
+    
 }
 <!DOCTYPE html>
 <html lang="en">
@@ -134,28 +135,31 @@
         </div>
         
        <form asp-action="Login" method="post" class="php-email-form">
+            @Html.AntiForgeryToken()
             <div asp-validation-summary="ModelOnly" class="error-message4"></div>
+           
             
-            <div class="form-floating mb-3">
-                <input asp-for="Email" class="form-control" type="email" placeholder="Email">
-                <label asp-for="Email">Email</label>
-                <span asp-validation-for="Email" class="text-danger"></span>
-            </div>
-            
-            <div class="form-floating mb-3">
-                <input asp-for="Password" type="password" class="form-control" placeholder="Mot de passe">
+                <div class="form-floating mb-3">
+                    <input asp-for="Email" class="form-control" type="email" placeholder="Email">
+                    <label asp-for="Email">Email</label>
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input asp-for="Password" type="password" class="form-control" placeholder="Mot de passe">
                 <label asp-for="Password">Mot de passe</label>
                 <span class="toggle-password" onclick="togglePassword()">
                     <i class="fas fa-eye"></i>
                 </span>
                 <span asp-validation-for="Password" class="text-danger"></span>
             </div>
-            
+                   
             <div class="d-grid gap-2">
-                <button type="submit" class="btn btn-ecs btn-lg">
+                    <button type="submit" class="btn btn-ecs btn-lg">
                     <i class="fas fa-sign-in-alt me-2"></i>Connexion
                 </button>
             </div>
+            
         </form>
     </div>
 
@@ -182,3 +186,4 @@
     </script>
 </body>
 </html>
+

@@ -32,7 +32,7 @@ namespace ECS_Informatique.ViewModel
         public string TypeAttaque { get; set; }  //= "SQL Injection";
 
         [Column(TypeName = "varchar(200)")]
-        public string LocalisationMap { get; set; }
+        public string? LocalisationMap { get; set; }
 
         public int NombreTentatives { get; set; }
         

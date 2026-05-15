@@ -1,335 +1,157 @@
-﻿
 @{
-    Layout = null;
+    ViewData["Title"] = "Candidature Spontanée — Rejoignez l'Excellence";
 }
 
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <title>Candidature spontanée</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
-
-  <!-- Favicons -->
-  <link href="~/assets/img/logo1.png" rel="icon">
-  <link href="~/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="~/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="~/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="~/assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="~/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="~/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="~/assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: BizPage
-  * Template URL: https://bootstrapmade.com/bizpage-bootstrap-business-template/
-  * Updated: Aug 07 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
-</head>
-<style>
-    .php-email-form .error-message4 {
-    display: none;
-    background: #df1529;
-    color: #ffffff;
-    text-align: left;
-    padding: 15px;
-    margin-bottom: 24px;
-    font-weight: 600;
-}
-
-
-.php-email-form .sent-message4 {
-    display: none;
-    color: #ffffff;
-    background: #059652;
-    text-align: center;
-    padding: 15px;
-    margin-bottom: 24px;
-    font-weight: 600;
-}
-</style>
-
-<body class="service-details-page">
-
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-
-      <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="~/assets/img/logo.png" alt=""> -->
-        <img style="width: auto; height: auto;" src="~/assets/img/logo2.png"  alt="">
-      </a>
-
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a asp-controller="Accueil" asp-action="Index" asp-fragment="hero" class="active">Accueil</a></li>
-          <li><a asp-controller="Accueil" asp-action="Index" asp-fragment="about">À propos</a></li>
-          <li><a asp-controller="Accueil" asp-action="Index" asp-fragment="services">Services</a></li>
-         <!-- <li><a href="#portfolio">Portfolio</a></li> -->
-        <!-- <li><a href="#References">References</a></li>-->
-        <!-- <li><a href="#Partenaires">Partenaires</a></li>-->
-          <li><a asp-controller="Accueil" asp-action="Index" asp-fragment="team">Équipe</a></li>
-         <!-- <li><a href="blog.html">Blog</a></li> -->
-          <li class="dropdown"><a href=""><span>Carriére</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-            <ul>
-             <li><a asp-controller="Accueil" asp-action="Carriere">Voir nous offers</a></li>
-              <li><a asp-controller="Accueil" asp-action="DemandeLibre">Candidature spontanée</a></li>
-            </ul>
-          </li>
-          <li><a asp-controller="Accueil" asp-action="Index" asp-fragment="contact">Contact</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
-
-    </div>
-  </header>
-
-  <main class="main">
-
-    <!-- Page Title -->
-    <div class="page-title dark-background" data-aos="fade" style="background-image: url('/assets/img/entreprise/photoequipe.jpg');">
-      <div class="container position-relative">
-        <h1>Carriére</h1>
-        <p>Rejoignez-nous ! Envoyez-nous votre candidature ou vos questions sur nos offres. Notre service RH vous recontactera.</p>
-        <nav class="breadcrumbs">
-          <ol>
-            <li><a href="index.html">Home</a></li>
-            <li class="current">Carriére / Candidature spontanée</li>
-          </ol>
-        </nav>
-      </div>
-    </div><!-- End Page Title -->
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Candidature spontanée</h2>
-        <p>Nous sommes à votre écoute ! N'hésitez pas à nous contacter pour toute question ou demande d'information. Nous serons ravis de vous aider et de répondre à vos besoins.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
- 
-        <form id="DemandeForm" asp-action="DemandeLibre" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="300" enctype="multipart/form-data">
-            @Html.AntiForgeryToken()
-          <div class="row gy-4">
-            
-            <div class="col-md-4">
-              <input type="text" name="Name" class="form-control" placeholder="Nom et Prénom" required="">
+<main>
+    <section class="editorial-hero">
+        <div class="section-number">01</div>
+        <div class="ms-container">
+            <div class="reveal">
+                <span class="section-label">Talents</span>
+                <h1 class="mt-3">Candidature Spontanée.</h1>
+                <div class="accent-rule mt-4"></div>
+                <p class="reveal reveal-delay-2 mt-4 text-muted fs-5" style="max-width: 650px;">
+                    Vous êtes passionné par l'informatique et souhaitez mettre votre talent au service d'une institution de référence ? Votre profil nous intéresse.
+                </p>
             </div>
+        </div>
+    </section>
 
-            <div class="col-md-4 ">
-              <input type="email" class="form-control" name="Email" placeholder="Email" required="">
-            </div>
-
-            <div class="col-md-4 ">
-              <input type="tel" class="form-control" name="Phone" placeholder="Téléphone" required="">
-            </div>
-
-            <div class="col-md-4 btn-group" role="group">
-              <input type="radio" class="btn-check" name="JobType" id="stage" value="stage" required>
-              <label class="btn btn-outline-success" for="stage" style="--bs-btn-active-bg: #18D26E; --bs-btn-active-border-color: #18D26E;">Stage</label>
-            
-              <input type="radio" class="btn-check" name="JobType" id="emploi" value="emploi">
-              <label class="btn btn-outline-success" for="emploi" style="--bs-btn-active-bg: #18D26E; --bs-btn-active-border-color: #18D26E;">Emploi</label>
-            </div>
-
-            <div class="col-md-12">
-              <input type="text" class="form-control" name="Poste" placeholder="Le poste que vous recherchez" required="">
-            </div>
-
-            <div class="col-md-6 d-flex align-items-center">
-              <div class="form-group w-100">
-                <label for="CV" class="form-label">Téléverser un CV</label>
-                <div class="input-group">
-                  <input 
-                    type="file" 
-                    class="form-control" 
-                    id="CV" 
-                    name="CV" 
-                    accept=".pdf" 
-                    required
-                    onchange="checkFileSize(this)"
-                  >
-                  
+    <section class="ms-section border-top-fine">
+        <div class="section-number">02</div>
+        <div class="ms-container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <div class="reveal">
+                        <span class="section-label mb-3 d-block">Formulaire</span>
+                        <h2 class="h3 fw-bold">Parlez-nous de vous.</h2>
+                        <p class="text-muted mt-4">Remplissez ce formulaire pour soumettre votre profil à notre service des Ressources Humaines.</p>
+                        
+                        <div class="ms-card mt-5 bg-light border-0">
+                            <h4 class="h6 fw-bold mb-3">Processus de Recrutement</h4>
+                            <ul class="list-unstyled small text-muted">
+                                <li class="mb-3 d-flex align-items-start gap-2">
+                                    <i class="bi bi-check2-circle text-primary"></i>
+                                    <span>Revue de votre profil par nos experts techniques.</span>
+                                </li>
+                                <li class="mb-3 d-flex align-items-start gap-2">
+                                    <i class="bi bi-check2-circle text-primary"></i>
+                                    <span>Premier entretien de qualification.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-check2-circle text-primary"></i>
+                                    <span>Intégration au sein de nos pôles d'excellence.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
-                <div class="form-text">Seuls les fichiers PDF sont acceptés. Taille maximale : 10 Mo.</div>
-              </div>
+                
+                <div class="col-lg-8">
+                    <div class="ms-card reveal reveal-delay-2 p-5 bg-white shadow-sm border-fine">
+                        <form id="DemandeForm" asp-action="DemandeLibre" method="post" enctype="multipart/form-data">
+                            @Html.AntiForgeryToken()
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <label class="small fw-bold text-muted mb-2">Nom Complet</label>
+                                    <input type="text" name="Name" class="form-control-editorial" placeholder="Jean Dupont" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="small fw-bold text-muted mb-2">Email Professionnel</label>
+                                    <input type="email" name="Email" class="form-control-editorial" placeholder="jean@exemple.com" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="small fw-bold text-muted mb-2">Téléphone</label>
+                                    <input type="tel" name="Phone" class="form-control-editorial" placeholder="+212 6..." required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="small fw-bold text-muted mb-2">Type de Demande</label>
+                                    <div class="d-flex gap-4 mt-2">
+                                        <div class="form-check custom-radio">
+                                            <input class="form-check-input" type="radio" name="JobType" id="stage" value="stage" required checked>
+                                            <label class="form-check-label small fw-bold" for="stage">Stage</label>
+                                        </div>
+                                        <div class="form-check custom-radio">
+                                            <input class="form-check-input" type="radio" name="JobType" id="emploi" value="emploi">
+                                            <label class="form-check-label small fw-bold" for="emploi">Emploi</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="small fw-bold text-muted mb-2">Poste ou Domaine Recherché</label>
+                                    <input type="text" name="Poste" class="form-control-editorial" placeholder="ex: Ingénieur Systèmes, Développeur Full-stack..." required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="small fw-bold text-muted mb-2">CV (PDF uniquement, max 10Mo)</label>
+                                    <input type="file" name="CV" class="form-control-editorial" id="cvInput" accept=".pdf" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="small fw-bold text-muted mb-2">Message ou Motivation</label>
+                                    <textarea name="Message" class="form-control-editorial" rows="6" placeholder="Décrivez votre parcours et vos aspirations..." required></textarea>
+                                </div>
+                                <div class="col-12 mt-4 text-center">
+                                    <div class="sent-message4 alert alert-success d-none mb-3"></div>
+                                    <div class="error-message4 alert alert-danger d-none mb-3"></div>
+                                    <button type="submit" id="btn-dmnd" class="hero-btn-primary w-100 py-3 border-0">Soumettre ma candidature <i class="bi bi-send ms-2"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
             </div>
-
-            <div class="col-md-12">
-              <textarea class="form-control" name="Message" rows="6" placeholder="Letter de motivation" required=""></textarea>
-            </div>
-
-            <div class="col-md-12 text-center">
-           <div class="error-message4" style="display:none;">Errour</div>
-           <div class="sent-message4" style="display:none;">Ton demande est bien reçu. Merci!</div>
-            <button id="btn-dmnd" type="submit">Envoyer</button>
         </div>
+    </section>
+</main>
 
-          </div>
-        </form><!-- End Contact Form -->
-
-      </div>
-
-    </section><!-- /Contact Section -->
-
-  </main>
-
-  <footer id="footer" class="footer dark-background">
-
-    <div class="container footer-top">
-      <div class="row gy-4">
-        <div class="col-lg-6 col-md-6 footer-about">
-          <a href="index.html" class="logo d-flex align-items-center">
-            <span class="sitename">ECS Informatique</span>
-          </a>
-          <div class="footer-contact pt-3">
-            <p>Siége Rabat</p>
-            <p>54 Avenue Mehdi Ben Barka - Rabat, Maroc</p>
-            <p class="mt-3"><strong>Téléphone:</strong> <span>+212(0) 530-300600</span></p>
-            <p><strong>Email:</strong> <span>ecs@ecs.net.ma</span></p>
-          </div>
-          <div class="social-links d-flex mt-4">
-            <a href=""><i class="bi bi-twitter-x"></i></a>
-            <a href=""><i class="bi bi-facebook"></i></a>
-            <a href=""><i class="bi bi-instagram"></i></a>
-            <a href=""><i class="bi bi-linkedin"></i></a>
-          </div>
-        </div>
-
-        <div class="col-lg-3 col-md-3 footer-links">
-          <h4>Liens utiles</h4>
-          <ul>
-            <li><a href="index.html#hero">Accueil</a></li>
-            <li><a href="index.html#about">À propos</a></li>
-            <li><a href="index.html#services">Services</a></li>
-            <li><a href="index.html#team">Équipe</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
-          </ul>
-        </div>
-
-        <div class="col-lg-3 col-md-3 footer-links">
-          <h4>Nos Services</h4>
-          <ul>
-            <li><a href="index.html#services">Développement d'applications</a></li>
-            <li><a href="index.html#services">Sécurité des systèmes d'information</a></li>
-            <li><a href="index.html#services">Infrastructure</a></li>
-            <li><a href="index.html#services">Business Intelligence</a></li>
-            <li><a href="index.html#services">Cloud</a></li>
-            <li><a href="index.html#services">ERP Education</a></li>
-          </ul>
-        </div>
-
-        
-
-      </div>
-    </div>
-
-    <div class="container copyright text-center mt-4">
-      <p>© <span>1988-2025</span> <strong class="px-1 sitename">ECS Informatique</strong></p>
-      
-    </div>
-
-  </footer>
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="~/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="~/assets/vendor/php-email-form/validate.js"></script>
-  <script src="~/assets/vendor/aos/aos.js"></script>
-  <script src="~/assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="~/assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="~/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="~/assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="~/assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="~/assets/js/main.js"></script>
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-
-  <!-- JavaScript for handling the "Voir l'offre" button -->
-  <script>
-   
-
-    function checkFileSize(input) {
-    const maxSize = 10 * 1024 * 1024; // 50MB in bytes
-    if (input.files[0] && input.files[0].size > maxSize) {
-      alert('La taille du fichier dépasse la limite de 10 Mo.');
-      input.value = ''; // Clear the file input
-    }
-  }
-    </script>
-
+@section Scripts {
     <script>
-        $(document).ready(function() {
-    $('#DemandeForm').submit(function(e) {
-        e.preventDefault();
-        
-        var form = $(this);
-        var formData = new FormData(form[0]);
-        
-        // Show loading state
-        $('#btn-dmnd').prop('disabled', true).text('Envoi en cours...');
-        
-        $.ajax({
-            url: form.attr('action'),
-            type: 'POST', // Explicitly set to POST
-            data: formData,
-            processData: false,
-            contentType: false,
-            enctype: 'multipart/form-data',
-            success: function(response) {
-                if (response.success) {
-                    $('#btn-dmnd').hide();
-                    $('.error-message4').hide();
-                    $('.sent-message4').text(response.message || "Votre demande a été envoyée avec succès!").show();
-                    form[0].reset();
-                } else {
-                    showError(response.errors || ["Une erreur s'est produite"]);
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('DemandeForm');
+            const btn = document.getElementById('btn-dmnd');
+            const successMsg = document.querySelector('.sent-message4');
+            const errorMsg = document.querySelector('.error-message4');
+            const cvInput = document.getElementById('cvInput');
+
+            // File size validation
+            cvInput.addEventListener('change', () => {
+                const maxSize = 10 * 1024 * 1024;
+                if (cvInput.files[0] && cvInput.files[0].size > maxSize) {
+                    alert('La taille du fichier dépasse la limite de 10 Mo.');
+                    cvInput.value = '';
                 }
-            },
-            error: function(xhr) {
-                var errorMsg = ["Erreur lors de l'envoi"];
-                if (xhr.responseJSON && xhr.responseJSON.errors) {
-                    errorMsg = xhr.responseJSON.errors;
+            });
+
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                btn.disabled = true;
+                btn.innerText = 'Envoi en cours...';
+                
+                try {
+                    const formData = new FormData(form);
+                    const response = await fetch(form.action, {
+                        method: 'POST',
+                        body: formData
+                    });
+                    
+                    const result = await response.json();
+                    if (result.success) {
+                        successMsg.innerText = result.message || "Candidature envoyée avec succès.";
+                        successMsg.classList.remove('d-none');
+                        errorMsg.classList.add('d-none');
+                        form.style.opacity = '0.3';
+                        form.style.pointerEvents = 'none';
+                    } else {
+                        throw new Error(result.errors?.join('<br>') || "Une erreur s'est produite.");
+                    }
+                } catch (err) {
+                    errorMsg.innerHTML = err.message;
+                    errorMsg.classList.remove('d-none');
+                    successMsg.classList.add('d-none');
+                } finally {
+                    btn.disabled = false;
+                    btn.innerText = 'Soumettre ma candidature';
                 }
-                showError(errorMsg);
-            },
-            complete: function() {
-                $('#btn-dmnd').prop('disabled', false).text('Envoyer');
-            }
+            });
         });
-        
-        function showError(errors) {
-            $('.sent-message4').hide();
-            $('.error-message4').html(errors.join('<br>')).show();
-        }
-    });
-});
     </script>
-
-</body>
-
-</html>
+}

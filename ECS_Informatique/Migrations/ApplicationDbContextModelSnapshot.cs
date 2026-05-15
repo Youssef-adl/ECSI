@@ -182,7 +182,6 @@ namespace ECS_Informatique.Migrations
                         .HasColumnType("varchar(50)");
 
                     b.Property<string>("LocalisationMap")
-                        .IsRequired()
                         .HasColumnType("varchar(200)");
 
                     b.Property<int>("NombreTentatives")
